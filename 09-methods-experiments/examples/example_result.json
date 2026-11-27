@@ -1,0 +1,26 @@
+{
+  "case_id": "synthetic-methods-demo",
+  "example": true,
+  "draft_path": "example_draft.md",
+  "status": "partial",
+  "status_reason": "合成示例。已定位正文参数与本次运行值，仍待确认对照和验证设置。",
+  "parameter_sources": [
+    {"name": "learning_rate", "value": "1e-3", "unit": "—", "scope": "计划配置", "source_file": "config.yaml", "line_no": 8},
+    {"name": "learning_rate", "value": 0.0005, "unit": "—", "scope": "本次训练", "source_file": "run.log", "line_no": 3},
+    {"name": "epochs", "value": 4, "unit": "epochs", "scope": "本次训练", "source_file": "run.log", "line_no": 3},
+    {"name": "seed", "value": 17, "unit": "—", "scope": "本次数据生成", "source_file": "run.log", "line_no": 3},
+    {"name": "repeats", "value": 1, "unit": "runs", "scope": "本次实验", "source_file": "run.log", "line_no": 3},
+    {"name": "dataset", "value": "SyntheticSignals", "unit": "—", "scope": "合成数据集", "source_file": "run.log", "line_no": 4},
+    {"name": "dataset_version", "value": "demo-v1", "unit": "—", "scope": "合成数据集", "source_file": "run.log", "line_no": 4},
+    {"name": "train_size", "value": 80, "unit": "samples", "scope": "训练集", "source_file": "run.log", "line_no": 4},
+    {"name": "test_size", "value": 20, "unit": "samples", "scope": "测试集", "source_file": "run.log", "line_no": 4},
+    {"name": "device", "value": "CPU", "unit": "—", "scope": "运行环境", "source_file": "run.log", "line_no": 5},
+    {"name": "python_version", "value": "3.12.9", "unit": "—", "scope": "运行环境", "source_file": "run.log", "line_no": 5}
+  ],
+  "gaps": [
+    {"item": "learning_rate", "question": "确认目标运行标识及配置对应关系。", "sources": ["config.yaml:L8", "run.log:L2", "run.log:L3"]},
+    {"item": "validation", "question": "确认是否另设验证集及如何选择模型。"},
+    {"item": "baseline", "question": "补充同划分、同指标的对照实验或说明不适用。"},
+    {"item": "hardware", "question": "如需比较运行性能，补充 CPU 型号及操作系统。"}
+  ]
+}

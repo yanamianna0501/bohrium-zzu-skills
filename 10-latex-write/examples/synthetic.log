@@ -1,0 +1,25 @@
+Synthetic test fixture. These lines describe independent diagnostic forms and were manually composed.
+(./main.tex
+("./sections/preamble with space.tex"
+./sections/preamble with space.tex:8: LaTeX Error: File 'fixture-missing.sty' not found.
+l.8 \usepackage{fixture-missing}
+)
+(./sections/body.tex
+! Package fontspec Error:
+(fontspec)                The font "Fixture Font" cannot be found.
+
+l.17 \setmainfont{Fixture Font}
+! Emergency stop.
+l.18 \begin{document}
+)
+(./sections/math.tex
+! Undefined control sequence.
+l.23 \badcontrolsequence
+Overfull \hbox (14.25pt too wide) in paragraph at lines 24--26
+LaTeX Warning: Reference 'eq:unknown' on page 1 undefined on input line 27.
+Package natbib Warning: Citation 'unknown2026' on page 1 undefined on input line 28.
+)
+./main.tex:31: LaTeX Error: File 'fixture-article.cls' not found.
+l.31 \documentclass{fixture-article}
+)
+!  ==> Fatal error occurred, no output PDF file produced!

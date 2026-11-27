@@ -1,0 +1,34 @@
+{
+  "example": true,
+  "source_id": "tile-study-a",
+  "doi": "10.0000/synthetic-tile-a",
+  "title": "Synthetic tile study A",
+  "authors": [
+    "A. Example"
+  ],
+  "license": "CC BY 4.0",
+  "sections": [
+    {
+      "title": "Methods",
+      "paragraphs": [
+        {
+          "paragraph_id": "p-1",
+          "text": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K."
+        }
+      ]
+    },
+    {
+      "title": "Results",
+      "paragraphs": [
+        {
+          "id": "p-2",
+          "text": "The first statement says that Tile A under the 300 K Standard Cycle showed reflectance gain."
+        },
+        {
+          "id": "p-3",
+          "text": "The final statement says that Tile A under the 300 K Standard Cycle showed no reflectance gain."
+        }
+      ]
+    }
+  ]
+}

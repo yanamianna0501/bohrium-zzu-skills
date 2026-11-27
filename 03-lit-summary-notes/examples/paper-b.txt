@@ -1,0 +1,19 @@
+1. Question and Design
+
+We ask whether a thin correction film lowers prediction error under temperature cycling.
+
+2. Bench Records
+
+The sample comprises 48 independent bench runs at an input of 200 lx.
+
+2.1 Calibration Protocol
+
+We compared the correction film with a no-film control under a 15–25 °C cycle, using root mean square error (RMSE).
+
+3. Observations
+
+Fig. 1. The correction film had an RMSE of 2.9 lx and the no-film control had an RMSE of 2.7 lx.
+
+4. Transfer Conditions
+
+The study did not evaluate field installations or illuminance levels other than 200 lx.

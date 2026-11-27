@@ -1,0 +1,33 @@
+{
+  "case_id": "example-synthetic-nanopub-20",
+  "example": true,
+  "input_files": [
+    "synthetic_source.json",
+    "task.md"
+  ],
+  "output_contract": {
+    "formats": [
+      "TriG",
+      "结构化 JSON"
+    ],
+    "required_fields": {
+      "case_id": "string",
+      "status": {
+        "enum": [
+          "success",
+          "partial",
+          "unable"
+        ]
+      },
+      "nanopubs": "array",
+      "boundaries": "array",
+      "artifacts": "object",
+      "example": {
+        "const": true
+      }
+    },
+    "required_artifacts": [
+      "sample_nanopubs_20.trig"
+    ]
+  }
+}

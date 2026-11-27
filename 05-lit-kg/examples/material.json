@@ -1,0 +1,31 @@
+{
+  "example": true,
+  "DOI": "10.0000/synthetic-tile-a",
+  "title": "Synthetic tile study A",
+  "authors": [
+    "A. Example"
+  ],
+  "pages": [
+    {
+      "id": "1",
+      "page_number": 1,
+      "paragraphs": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "text": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K."
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "text": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K."
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-2",
+          "text": "The index H2 used the expression I2 = R2. Error bars are not reported."
+        }
+      ]
+    }
+  ]
+}

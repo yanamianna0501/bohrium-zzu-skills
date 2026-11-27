@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML">
+  <!-- Synthetic fixture. -->
+  <front>
+    <article-meta>
+      <article-id pub-id-type="doi">10.0000/synthetic-tile-b</article-id>
+      <title-group><article-title>Synthetic tile study B</article-title></title-group>
+      <contrib-group><contrib contrib-type="author"><name><surname>Example</surname><given-names>B.</given-names></name></contrib></contrib-group>
+      <permissions><license><license-p>CC BY 4.0</license-p></license></permissions>
+    </article-meta>
+  </front>
+  <body>
+    <sec><title>Methods and Results</title>
+      <p id="p-1">We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.</p>
+      <p xml:id="p-2">The index H<sub>2</sub> used the expression <inline-formula><alternatives><mml:math><mml:msub><mml:mi>I</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>=</mml:mo><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:math><tex-math>I_2 = R^2</tex-math></alternatives></inline-formula>. Error bars are not reported.</p>
+    </sec>
+  </body>
+</article>

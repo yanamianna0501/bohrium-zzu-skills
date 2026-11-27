@@ -1,0 +1,73 @@
+{
+  "example": true,
+  "case_id": "example-signal-filter",
+  "output_contract": {
+    "required": ["case_id", "output_contract", "paragraphs", "glossary", "limitations", "status"],
+    "properties": {
+      "paragraphs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["sec_p_idx", "source", "translation", "locator", "notes"]
+        }
+      },
+      "glossary": {"type": "array"},
+      "limitations": {"type": "array"},
+      "status": {"type": "object", "required": ["state", "reason"]}
+    }
+  },
+  "paragraphs": [
+    {
+      "sec_p_idx": "S1_P01", "source": "# Methods", "translation": "# 方法",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 1, "line_end": 1},
+      "notes": "对应方法章节标题。"
+    },
+    {
+      "sec_p_idx": "S1_P02",
+      "source": "We used a Low-Pass Filter (LPF) on the simulated trace at 12 mg/kg [1-3]. The LPF kept $x_t$ unchanged in the control, and the threshold was p < 0.05.",
+      "translation": "我们对 12 mg/kg 条件下的模拟轨迹使用了低通滤波器（LPF）[1-3]。LPF 保持对照中的 $x_t$ 不变，阈值为 p < 0.05。",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 3, "line_end": 3},
+      "notes": "锁定低通滤波器，保留缩写及对照条件。"
+    },
+    {
+      "sec_p_idx": "S1_P03",
+      "source": "Figure 1. A synthetic test trace with an offset of \\(1.2\\times10^{-3}\\).",
+      "translation": "图 1. 偏移量为 \\(1.2\\times10^{-3}\\) 的合成测试轨迹。",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 5, "line_end": 5},
+      "notes": "图 1 的题注，保留偏移量公式。"
+    },
+    {
+      "sec_p_idx": "S2_P01", "source": "# Results", "translation": "# 结果",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 7, "line_end": 7},
+      "notes": "对应结果章节标题。"
+    },
+    {
+      "sec_p_idx": "S2_P02",
+      "source": "The Low-Pass Filter may reduce noise by 5%, but we did not observe a change in the baseline (Sample, 2020).",
+      "translation": "低通滤波器可能使噪声降低 5%，但我们没有观察到基线变化 (Sample, 2020)。",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 9, "line_end": 9},
+      "notes": "用“可能”保留限定强度，否定仅修饰所观察到的基线变化。"
+    },
+    {
+      "sec_p_idx": "S2_P03",
+      "source": "$$\ny_t = a x_t\n$$", "translation": "$$\ny_t = a x_t\n$$",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 11, "line_end": 13},
+      "notes": "独立公式按原样保留。"
+    },
+    {
+      "sec_p_idx": "S3_P01", "source": "# References", "translation": "# 参考文献",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 15, "line_end": 15},
+      "notes": "对应参考文献章节标题。"
+    },
+    {
+      "sec_p_idx": "S3_P02",
+      "source": "[1] Sample, A. (2020). A synthetic record.",
+      "translation": "[1] Sample, A. (2020). A synthetic record.（题名译文：一条合成记录。）",
+      "locator": {"source": "source.md", "page_start": null, "page_end": null, "line_start": 17, "line_end": 17},
+      "notes": "书目信息原样保留，附题名译文。"
+    }
+  ],
+  "glossary": [{"source": "Low-Pass Filter", "target": "低通滤波器", "acronym": "LPF", "first_id": "S1_P02"}],
+  "limitations": [],
+  "status": {"state": "success", "reason": "虚构示例的 8 个可读段落均已处理。"}
+}

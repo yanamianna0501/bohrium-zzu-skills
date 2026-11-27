@@ -1,0 +1,13 @@
+{
+  "case_id": "synthetic-layout-001",
+  "attachments": ["synthetic.pdf"],
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "sections": {"type": "array"},
+      "tables": {"type": "array"},
+      "document_file": {"type": "string"}
+    },
+    "required": ["sections", "tables", "document_file"]
+  }
+}

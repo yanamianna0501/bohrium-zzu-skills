@@ -1,0 +1,19 @@
+{
+  "case_id": "synthetic-latex-001",
+  "example": true,
+  "inputs": ["broken.tex", "refs.bib"],
+  "target_engine": "pdflatex",
+  "target_template": "article",
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "status", "artifacts", "evidence", "limitations", "compiler_available"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"enum": ["success", "partial", "unable_to_determine"]},
+      "artifacts": {"type": "object"},
+      "evidence": {"type": "array"},
+      "limitations": {"type": "array"},
+      "compiler_available": {"type": "boolean"}
+    }
+  }
+}

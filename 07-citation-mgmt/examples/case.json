@@ -1,0 +1,41 @@
+{
+  "case_id": "synthetic-citation-07",
+  "example": true,
+  "target_style": "GB/T 7714—2015 顺序编码",
+  "manuscript": "manuscript.md",
+  "libraries": ["library.bib", "library.ris"],
+  "source_excerpts": "source_excerpts.md",
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "manuscript", "bibliography", "evidence", "status", "status_reason"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "manuscript": {"type": "string"},
+      "bibliography": {"type": "array", "items": {"type": "string"}},
+      "evidence": {
+        "type": "object",
+        "required": ["claims", "limitations"],
+        "properties": {
+          "claims": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["manuscript_locator", "source", "source_locator", "status", "basis"],
+              "properties": {
+                "manuscript_locator": {"type": "string", "minLength": 1},
+                "source": {"type": "string", "minLength": 1},
+                "source_locator": {"type": "string", "minLength": 1},
+                "status": {"enum": ["supported", "partially_supported", "contradicted", "unverified"]},
+                "basis": {"type": "string", "minLength": 1}
+              }
+            }
+          },
+          "limitations": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      },
+      "status": {"enum": ["success", "partial", "unable_to_determine"]},
+      "status_reason": {"type": "string", "minLength": 1}
+    }
+  }
+}

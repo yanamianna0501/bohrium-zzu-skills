@@ -1,0 +1,97 @@
+{
+  "example": true,
+  "case_id": "synthetic-citation-07",
+  "status": "partial",
+  "status_reason": "The draft and bibliography were synchronized. The similar 2022 proceedings record remains separate pending version or identity evidence.",
+  "manuscript": "# 陶片校正试验\n\n涂层托盘的空白对照应与样件使用同一照明条件 [1]。微孔陶片在固定入射角下可用空白样件值校正反射系数 [2]。样架由作者搭建。\n\n图 1. 涂层托盘对照示意，改绘自 [1]。\n\n| 环节 | 来源 |\n| --- | --- |\n| 反射校正 | [2] |\n\n## 参考文献\n\n[1] LEE M. Calibration of coated trays[J]. Synthetic Materials Methods, 2021, 8(1): 20-24.\n\n[2] 张明, 陈清. 微孔陶片的反射校正[J]. 合成陶片研究, 2019, 5(2): 31-38. DOI:10.55555/synthetic.tile.2019\n\n## 附录 A\n\n空白校正的具体条件见 [2]。\n",
+  "bibliography": [
+    "[1] LEE M. Calibration of coated trays[J]. Synthetic Materials Methods, 2021, 8(1): 20-24.",
+    "[2] 张明, 陈清. 微孔陶片的反射校正[J]. 合成陶片研究, 2019, 5(2): 31-38. DOI:10.55555/synthetic.tile.2019"
+  ],
+  "evidence": {
+    "claims": [
+      {
+        "manuscript_locator": "Body paragraph 1, sentence 1",
+        "source": "glaze2021",
+        "source_locator": "source_excerpts.md, p. 21, Methods paragraph 1",
+        "status": "supported",
+        "basis": "The excerpt specifies shared illumination for the coated-tray baseline and specimens."
+      },
+      {
+        "manuscript_locator": "Body paragraph 1, sentence 2; Table row 1; Appendix A",
+        "source": "tile2019",
+        "source_locator": "source_excerpts.md, p. 32, Methods paragraph 2",
+        "status": "supported",
+        "basis": "The excerpt describes the fixed incidence angle and blank tile reflectance reading."
+      },
+      {
+        "manuscript_locator": "Body paragraph 1, sentence 3",
+        "source": "legacy2018",
+        "source_locator": "source_excerpts.md, p. 2, Materials paragraph 1",
+        "status": "unverified",
+        "basis": "The excerpt discusses a teaching tray. It provides no evidence about the draft's sample frame. The requested citation and its unused entry were removed."
+      },
+      {
+        "manuscript_locator": "Figure 1 caption",
+        "source": "glaze2021",
+        "source_locator": "source_excerpts.md, p. 21, Figure 1 mention",
+        "status": "partially_supported",
+        "basis": "The excerpt points to the arrangement in Figure 1. The source image is absent, so the adaptation has not been visually compared."
+      }
+    ],
+    "merge_reasons": [
+      {
+        "basis": [
+          "normalized_doi"
+        ],
+        "added_sources": [
+          {
+            "file": "library.ris",
+            "record": 1,
+            "input_key": "tile_ris",
+            "notes": {},
+            "input": 2
+          }
+        ],
+        "matched_sources": [
+          {
+            "file": "library.bib",
+            "record": 1,
+            "input_key": "tile2019",
+            "notes": {},
+            "input": 1
+          }
+        ]
+      }
+    ],
+    "ambiguities": [
+      {
+        "keys": [
+          "tile2019",
+          "zhang2022"
+        ],
+        "reasons": [
+          "similar_title_or_homonymous_author"
+        ],
+        "conflicting_fields": [
+          "pages",
+          "type",
+          "year"
+        ]
+      }
+    ],
+    "numbering_by_key": {
+      "glaze2021": 1,
+      "tile2019": 2
+    },
+    "limitations": [
+      "Synthetic excerpts and citation identifiers for demonstration.",
+      "No external DOI lookup was performed. DOI syntax and agreement across the two exports were checked.",
+      "The 2022 proceedings record has a similar title and first author, with a different year and publication type."
+    ],
+    "manual_review": [
+      "Compare the two Figure 1 images if supplied.",
+      "Check any claimed version link between tile2019 and zhang2022."
+    ]
+  }
+}

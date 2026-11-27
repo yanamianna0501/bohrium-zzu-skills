@@ -1,0 +1,3 @@
+Under the reference protocol, the latency made a record of 12.5 ms (p = 0.04), as shown in Fig. 2 and Table 1 [1]. This finding may give a support to the link between the scheduling setting and latency, but it does not prove causality.
+
+The delay was calculated by the following formula $L = T_2 - T_1$ \cite{synthetic-note}. The scheduling setting was kept the same in all runs.

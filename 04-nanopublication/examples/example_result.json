@@ -1,0 +1,671 @@
+{
+  "example": true,
+  "case_id": "example-synthetic-nanopub-20",
+  "status": "success",
+  "nanopubs": [
+    {
+      "assertion": {
+        "subject": "过滤器甲",
+        "relation": "decreases",
+        "object": "出口浊度",
+        "qualifiers": [
+          "在 20 °C 下"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "在 20 °C 下，过滤器甲降低出口浊度。",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 1
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7"
+    },
+    {
+      "assertion": {
+        "subject": "Coating B",
+        "relation": "increases",
+        "object": "surface reflectance",
+        "qualifiers": [
+          "at 45° incidence"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Coating B increased surface reflectance at 45° incidence.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 2
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b"
+    },
+    {
+      "assertion": {
+        "subject": "Module C",
+        "relation": "no_significant_difference",
+        "object": "mean latency",
+        "qualifiers": [
+          "against Baseline C"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Module C showed no significant difference in mean latency against Baseline C.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 3
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd"
+    },
+    {
+      "assertion": {
+        "subject": "Particle count",
+        "relation": "associated_with",
+        "object": "flow rate",
+        "qualifiers": [
+          "across the sampled settings"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Particle count correlated with flow rate across the sampled settings.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 4
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a"
+    },
+    {
+      "assertion": {
+        "subject": "Valve closure",
+        "relation": "causes",
+        "object": "flow interruption",
+        "qualifiers": [
+          "in the bench circuit"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Valve closure caused flow interruption in the bench circuit.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 5
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80"
+    },
+    {
+      "assertion": {
+        "subject": "Estimator F",
+        "relation": "outperforms",
+        "object": "Estimator G",
+        "qualifiers": [
+          "on the validation split"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Estimator F outperformed Estimator G on the validation split.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 6
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d"
+    },
+    {
+      "assertion": {
+        "subject": "Sensor G",
+        "relation": "has_value",
+        "object": "12.5 mV",
+        "qualifiers": [
+          "at zero load"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Sensor G measured 12.5 mV at zero load.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 7
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3"
+    },
+    {
+      "assertion": {
+        "subject": "Film H",
+        "relation": "has_property",
+        "object": "anisotropy",
+        "qualifiers": [
+          "after curing"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Film H exhibits anisotropy after curing.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 8
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6"
+    },
+    {
+      "assertion": {
+        "subject": "Pipeline I",
+        "relation": "uses",
+        "object": "median filtering",
+        "qualifiers": [
+          "before calibration"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Pipeline I used median filtering before calibration.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 9
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e"
+    },
+    {
+      "assertion": {
+        "subject": "Model J",
+        "relation": "predicts",
+        "object": "resonance frequency",
+        "qualifiers": [
+          "within the sampled load range"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Model J predicts resonance frequency within the sampled load range.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 10
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755"
+    },
+    {
+      "assertion": {
+        "subject": "屏蔽层 K",
+        "relation": "inhibits",
+        "object": "电磁串扰",
+        "qualifiers": [
+          "在屏蔽箱内"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "在屏蔽箱内，屏蔽层 K 抑制电磁串扰。",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 11
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94"
+    },
+    {
+      "assertion": {
+        "subject": "Switch L",
+        "relation": "activates",
+        "object": "backup power",
+        "qualifiers": [
+          "after a simulated outage"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Switch L activated backup power after a simulated outage.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 12
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc"
+    },
+    {
+      "assertion": {
+        "subject": "Trial M",
+        "relation": "compares",
+        "object": "two codecs",
+        "qualifiers": [
+          "using identical inputs"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Trial M compares two codecs using identical inputs.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 13
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2"
+    },
+    {
+      "assertion": {
+        "subject": "Experiment N",
+        "relation": "reports",
+        "object": "−0.42 kPa",
+        "qualifiers": [
+          "at the downstream port"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Experiment N reported −0.42 kPa at the downstream port.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 14
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410"
+    },
+    {
+      "assertion": {
+        "subject": "Sample O",
+        "relation": "is_a",
+        "object": "an elastomer",
+        "qualifiers": [
+          "under the study taxonomy"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Sample O was classified as an elastomer under the study taxonomy.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 15
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb"
+    },
+    {
+      "assertion": {
+        "subject": "支架 P",
+        "relation": "part_of",
+        "object": "夹具 Q",
+        "qualifiers": [],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "支架 P 是夹具 Q 的组成部分。",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 16
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870"
+    },
+    {
+      "assertion": {
+        "subject": "Coating R",
+        "relation": "increases",
+        "object": "read range",
+        "qualifiers": [
+          "at 20 °C"
+        ],
+        "polarity": "negated"
+      },
+      "evidence_snippet": "Coating R did not increase read range at 20 °C.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 17
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32"
+    },
+    {
+      "assertion": {
+        "subject": "Method S",
+        "relation": "increases",
+        "object": "throughput",
+        "qualifiers": [
+          "at fixed load"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Method S increased throughput at fixed load.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 18
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794"
+    },
+    {
+      "assertion": {
+        "subject": "Label T",
+        "relation": "has_value",
+        "object": "8%",
+        "qualifiers": [
+          "in the synthetic cohort"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Label T was 8% in the synthetic cohort.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 19,
+        "table": "Table S1",
+        "row": "T",
+        "column": "Share"
+      },
+      "evidence_type": "direct_evidence",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。源文直接报告该命题，适用范围见限定条件。",
+      "identifier": "urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10"
+    },
+    {
+      "assertion": {
+        "subject": "Run A",
+        "relation": "outperforms",
+        "object": "Run B",
+        "qualifiers": [
+          "for usable frame count in the two reported runs"
+        ],
+        "polarity": "affirmed"
+      },
+      "evidence_snippet": "Run A returned 12 usable frames.",
+      "evidence_location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 20,
+        "figure": "Figure S2",
+        "panel": "A"
+      },
+      "evidence_type": "indirect_inference",
+      "provenance": {
+        "paper": "脱敏合成报告 · 仪器与分析记录",
+        "authors": [
+          "合成作者 A",
+          "合成作者 B"
+        ],
+        "year": 2025,
+        "version": "v1-synthetic",
+        "data_source": "脱敏合成实验台账",
+        "paper_identifier": "urn:example:synthetic-report:v1"
+      },
+      "confidence_basis": "示例。两个可核验的计数支持这两个运行之间的描述性比较。",
+      "inference_basis": "Figure S2A 和 Table S3 分别报告 12 帧和 9 帧。12 大于 9，因此在可用帧数这一指标上 Run A 更高。未检验可重复性或显著性。",
+      "additional_evidence": [
+        {
+          "evidence_snippet": "Run B returned 9 usable frames.",
+          "evidence_location": {
+            "source_id": "synthetic-report",
+            "page": 4,
+            "table": "Table S3",
+            "row": "B",
+            "column": "Usable frames"
+          }
+        }
+      ],
+      "identifier": "urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c"
+    }
+  ],
+  "boundaries": [
+    "脱敏合成示例。结论仅适用于样例限定条件，现场实验未验证。",
+    "跨图表比较仅支持描述性推断，未报告显著性。"
+  ],
+  "artifacts": {
+    "trig": "sample_nanopubs_20.trig",
+    "json": "sample_nanopubs_20.json"
+  }
+}

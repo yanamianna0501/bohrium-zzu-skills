@@ -1,0 +1,1376 @@
+{
+  "case_id": "synthetic-ceramic-tiles-kg",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "sources",
+      "nodes",
+      "edges",
+      "merged_aliases",
+      "non_merge_decisions",
+      "queries",
+      "evidence_and_limits",
+      "run_status",
+      "scope_summary"
+    ]
+  },
+  "sources": {
+    "tile-study-a": {
+      "source_id": "tile-study-a",
+      "role": "primary",
+      "doi": "10.0000/synthetic-tile-a",
+      "title": "Synthetic tile study A",
+      "authors": [
+        "A. Example"
+      ],
+      "license": "CC BY 4.0",
+      "source_hash": "25e9dde72320c715423028f96a3f3d84c5cc74b3dae64679de84f5141d0d4e8b",
+      "files": [
+        "corpus-manifest.json",
+        "primary-material.json",
+        "material.json"
+      ],
+      "metadata_sources": {
+        "doi": "corpus-manifest.json",
+        "title": "corpus-manifest.json",
+        "authors": "corpus-manifest.json",
+        "license": "corpus-manifest.json",
+        "source_hash": "corpus-manifest.json"
+      }
+    },
+    "tile-study-b": {
+      "source_id": "tile-study-b",
+      "role": "secondary",
+      "doi": "10.0000/synthetic-tile-b",
+      "title": "Synthetic tile study B",
+      "authors": [
+        "B. Example"
+      ],
+      "license": "CC BY 4.0",
+      "source_hash": "140d80230fc25d1f44579080bc79f2f7b4d65bf5ad5cf62afc3cf7879b4c1115",
+      "files": [
+        "corpus-manifest.json",
+        "secondary-material.json",
+        "secondary-publisher.xml",
+        "material.json"
+      ],
+      "metadata_sources": {
+        "doi": "corpus-manifest.json",
+        "title": "corpus-manifest.json",
+        "authors": "corpus-manifest.json",
+        "license": "corpus-manifest.json",
+        "source_hash": "corpus-manifest.json"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "a-method",
+      "label": "diffuse reflectance spectroscopy",
+      "type": "method",
+      "scope": "concept",
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "primary-material.json"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "a-condition",
+      "label": "Standard Cycle",
+      "type": "experimental_condition",
+      "scope": "instance",
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "primary-material.json"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "a-tile",
+      "label": "Tile A",
+      "type": "sample",
+      "scope": "instance",
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "primary-material.json"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "a-gain",
+      "label": "reflectance gain",
+      "type": "observation",
+      "scope": "instance",
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-2",
+      "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "primary-material.json"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "b-method",
+      "label": "diffuse reflectance spectroscopy",
+      "type": "method",
+      "scope": "concept",
+      "source_id": "tile-study-b",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "secondary-material.json",
+        "secondary-publisher.xml"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "b-condition",
+      "label": "Standard Cycle",
+      "type": "experimental_condition",
+      "scope": "instance",
+      "source_id": "tile-study-b",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "secondary-material.json",
+        "secondary-publisher.xml"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "b-tile",
+      "label": "Tile B",
+      "type": "sample",
+      "scope": "instance",
+      "source_id": "tile-study-b",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "secondary-material.json",
+        "secondary-publisher.xml"
+      ],
+      "aliases": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "a-uses",
+      "subject": "a-tile",
+      "relation": "measured_with",
+      "object": "a-method",
+      "polarity": "affirmed",
+      "context": {},
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "primary-material.json"
+      ]
+    },
+    {
+      "id": "a-under",
+      "subject": "a-tile",
+      "relation": "tested_under",
+      "object": "a-condition",
+      "polarity": "affirmed",
+      "context": {},
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "primary-material.json"
+      ]
+    },
+    {
+      "id": "a-positive",
+      "subject": "a-tile",
+      "relation": "exhibits",
+      "object": "a-gain",
+      "polarity": "affirmed",
+      "context": {
+        "population_or_system": "Tile A",
+        "conditions": "300 K Standard Cycle",
+        "outcome": "reflectance gain"
+      },
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-2",
+      "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "primary-material.json"
+      ]
+    },
+    {
+      "id": "a-negative",
+      "subject": "a-tile",
+      "relation": "exhibits",
+      "object": "a-gain",
+      "polarity": "negated",
+      "context": {
+        "population_or_system": "Tile A",
+        "conditions": "300 K Standard Cycle",
+        "outcome": "reflectance gain"
+      },
+      "source_id": "tile-study-a",
+      "paragraph_id": "p-3",
+      "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "primary-material.json"
+      ]
+    },
+    {
+      "id": "b-uses",
+      "subject": "b-tile",
+      "relation": "measured_with",
+      "object": "b-method",
+      "polarity": "affirmed",
+      "context": {},
+      "source_id": "tile-study-b",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "secondary-material.json",
+        "secondary-publisher.xml"
+      ]
+    },
+    {
+      "id": "b-under",
+      "subject": "b-tile",
+      "relation": "tested_under",
+      "object": "b-condition",
+      "polarity": "affirmed",
+      "context": {},
+      "source_id": "tile-study-b",
+      "paragraph_id": "p-1",
+      "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "location_type": "jats_paragraph_id",
+      "page_number": null,
+      "evidence_files": [
+        "material.json",
+        "secondary-material.json",
+        "secondary-publisher.xml"
+      ]
+    }
+  ],
+  "alignment_proposals": [
+    {
+      "members": [
+        "a-method",
+        "b-method"
+      ],
+      "basis": "shared_identifier",
+      "shared_identifier": "method:DRS",
+      "reason": "Each synthetic article explicitly assigns method:DRS to diffuse reflectance spectroscopy.",
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K."
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K."
+        }
+      ]
+    },
+    {
+      "members": [
+        "a-condition",
+        "b-condition"
+      ],
+      "basis": "equivalent_definition",
+      "reason": "Test that identically named conditions are kept separate.",
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K."
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K."
+        }
+      ]
+    }
+  ],
+  "separation_proposals": [
+    {
+      "members": [
+        "a-tile",
+        "b-tile"
+      ],
+      "reason": "The studies explicitly name different physical test pieces."
+    }
+  ],
+  "merged_aliases": [
+    {
+      "members": [
+        "a-method",
+        "b-method"
+      ],
+      "source_ids": [
+        "tile-study-a",
+        "tile-study-b"
+      ],
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ]
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        }
+      ],
+      "basis": "shared_identifier",
+      "shared_identifier": "method:DRS",
+      "reason": "Each synthetic article explicitly assigns method:DRS to diffuse reflectance spectroscopy."
+    }
+  ],
+  "non_merge_decisions": [
+    {
+      "members": [
+        "a-condition",
+        "b-condition"
+      ],
+      "source_ids": [
+        "tile-study-a",
+        "tile-study-b"
+      ],
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ]
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        }
+      ],
+      "code": "instance_or_unknown_scope",
+      "reason": "The evidence does not establish a shared concept-level identity."
+    },
+    {
+      "members": [
+        "a-tile",
+        "b-tile"
+      ],
+      "source_ids": [
+        "tile-study-a",
+        "tile-study-b"
+      ],
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ]
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        }
+      ],
+      "code": "documented_distinction",
+      "reason": "The studies explicitly name different physical test pieces."
+    }
+  ],
+  "queries": [
+    {
+      "id": "method-neighborhood",
+      "definition": {
+        "id": "method-neighborhood",
+        "op": "entity",
+        "entity": "a-method"
+      },
+      "status": "matched",
+      "subgraph": {
+        "nodes": [
+          {
+            "id": "a-method",
+            "label": "diffuse reflectance spectroscopy",
+            "type": "method",
+            "scope": "concept",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "a-tile",
+            "label": "Tile A",
+            "type": "sample",
+            "scope": "instance",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "b-method",
+            "label": "diffuse reflectance spectroscopy",
+            "type": "method",
+            "scope": "concept",
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "b-tile",
+            "label": "Tile B",
+            "type": "sample",
+            "scope": "instance",
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ],
+            "aliases": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "a-uses",
+            "subject": "a-tile",
+            "relation": "measured_with",
+            "object": "a-method",
+            "polarity": "affirmed",
+            "context": {},
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ]
+          },
+          {
+            "id": "b-uses",
+            "subject": "b-tile",
+            "relation": "measured_with",
+            "object": "b-method",
+            "polarity": "affirmed",
+            "context": {},
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-method",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-tile",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-method",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-tile",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-uses",
+          "item_type": "edges"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-uses",
+          "item_type": "edges"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": [
+            "a-method",
+            "b-method"
+          ],
+          "item_type": "alignment"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": [
+            "a-method",
+            "b-method"
+          ],
+          "item_type": "alignment"
+        }
+      ],
+      "indeterminable": [
+        {
+          "id": "error-bars",
+          "kind": "unreported",
+          "reason": "The secondary article explicitly says that error bars are not reported.",
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-2",
+          "quote": "Error bars are not reported.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        },
+        {
+          "id": "a-conflict",
+          "kind": "source_conflict",
+          "reason": "The primary article contains explicit opposing statements about reflectance gain.",
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-3",
+          "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ]
+        }
+      ],
+      "aligned_pairs": [
+        [
+          "a-method",
+          "b-method"
+        ]
+      ]
+    },
+    {
+      "id": "cycle-comparison",
+      "definition": {
+        "id": "cycle-comparison",
+        "op": "compare",
+        "entity": "Standard Cycle",
+        "relation": "tested_under"
+      },
+      "status": "matched",
+      "subgraph": {
+        "nodes": [
+          {
+            "id": "a-condition",
+            "label": "Standard Cycle",
+            "type": "experimental_condition",
+            "scope": "instance",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "a-tile",
+            "label": "Tile A",
+            "type": "sample",
+            "scope": "instance",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "b-condition",
+            "label": "Standard Cycle",
+            "type": "experimental_condition",
+            "scope": "instance",
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "b-tile",
+            "label": "Tile B",
+            "type": "sample",
+            "scope": "instance",
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ],
+            "aliases": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "a-under",
+            "subject": "a-tile",
+            "relation": "tested_under",
+            "object": "a-condition",
+            "polarity": "affirmed",
+            "context": {},
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ]
+          },
+          {
+            "id": "b-under",
+            "subject": "b-tile",
+            "relation": "tested_under",
+            "object": "b-condition",
+            "polarity": "affirmed",
+            "context": {},
+            "source_id": "tile-study-b",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "secondary-material.json",
+              "secondary-publisher.xml"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-condition",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-tile",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-condition",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-tile",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-under",
+          "item_type": "edges"
+        },
+        {
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ],
+          "item_id": "b-under",
+          "item_type": "edges"
+        }
+      ],
+      "indeterminable": [
+        {
+          "members": [
+            "a-condition",
+            "b-condition"
+          ],
+          "source_ids": [
+            "tile-study-a",
+            "tile-study-b"
+          ],
+          "evidence": [
+            {
+              "source_id": "tile-study-a",
+              "paragraph_id": "p-1",
+              "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+              "location_type": "jats_paragraph_id",
+              "page_number": null,
+              "evidence_files": [
+                "material.json",
+                "primary-material.json"
+              ]
+            },
+            {
+              "source_id": "tile-study-b",
+              "paragraph_id": "p-1",
+              "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+              "location_type": "jats_paragraph_id",
+              "page_number": null,
+              "evidence_files": [
+                "material.json",
+                "secondary-material.json",
+                "secondary-publisher.xml"
+              ]
+            }
+          ],
+          "code": "instance_or_unknown_scope",
+          "reason": "The evidence does not establish a shared concept-level identity."
+        },
+        {
+          "members": [
+            "a-tile",
+            "b-tile"
+          ],
+          "source_ids": [
+            "tile-study-a",
+            "tile-study-b"
+          ],
+          "evidence": [
+            {
+              "source_id": "tile-study-a",
+              "paragraph_id": "p-1",
+              "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+              "location_type": "jats_paragraph_id",
+              "page_number": null,
+              "evidence_files": [
+                "material.json",
+                "primary-material.json"
+              ]
+            },
+            {
+              "source_id": "tile-study-b",
+              "paragraph_id": "p-1",
+              "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+              "location_type": "jats_paragraph_id",
+              "page_number": null,
+              "evidence_files": [
+                "material.json",
+                "secondary-material.json",
+                "secondary-publisher.xml"
+              ]
+            }
+          ],
+          "code": "documented_distinction",
+          "reason": "The studies explicitly name different physical test pieces."
+        },
+        {
+          "id": "error-bars",
+          "kind": "unreported",
+          "reason": "The secondary article explicitly says that error bars are not reported.",
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-2",
+          "quote": "Error bars are not reported.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        },
+        {
+          "id": "a-conflict",
+          "kind": "source_conflict",
+          "reason": "The primary article contains explicit opposing statements about reflectance gain.",
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-3",
+          "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ]
+        }
+      ],
+      "aligned_pairs": [],
+      "by_source": {
+        "tile-study-a": {
+          "node_ids": [
+            "a-condition",
+            "a-tile"
+          ],
+          "edge_ids": [
+            "a-under"
+          ]
+        },
+        "tile-study-b": {
+          "node_ids": [
+            "b-condition",
+            "b-tile"
+          ],
+          "edge_ids": [
+            "b-under"
+          ]
+        }
+      }
+    },
+    {
+      "id": "opposing-statements",
+      "definition": {
+        "id": "opposing-statements",
+        "op": "contradiction",
+        "relation": "exhibits"
+      },
+      "status": "matched",
+      "subgraph": {
+        "nodes": [
+          {
+            "id": "a-tile",
+            "label": "Tile A",
+            "type": "sample",
+            "scope": "instance",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-1",
+            "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "material.json",
+              "primary-material.json"
+            ],
+            "aliases": []
+          },
+          {
+            "id": "a-gain",
+            "label": "reflectance gain",
+            "type": "observation",
+            "scope": "instance",
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-2",
+            "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "primary-material.json"
+            ],
+            "aliases": []
+          }
+        ],
+        "edges": [
+          {
+            "id": "a-positive",
+            "subject": "a-tile",
+            "relation": "exhibits",
+            "object": "a-gain",
+            "polarity": "affirmed",
+            "context": {
+              "population_or_system": "Tile A",
+              "conditions": "300 K Standard Cycle",
+              "outcome": "reflectance gain"
+            },
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-2",
+            "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "primary-material.json"
+            ]
+          },
+          {
+            "id": "a-negative",
+            "subject": "a-tile",
+            "relation": "exhibits",
+            "object": "a-gain",
+            "polarity": "negated",
+            "context": {
+              "population_or_system": "Tile A",
+              "conditions": "300 K Standard Cycle",
+              "outcome": "reflectance gain"
+            },
+            "source_id": "tile-study-a",
+            "paragraph_id": "p-3",
+            "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+            "location_type": "jats_paragraph_id",
+            "page_number": null,
+            "evidence_files": [
+              "primary-material.json"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-1",
+          "quote": "We used diffuse reflectance spectroscopy (method:DRS) on Tile A under the Standard Cycle at 300 K.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "primary-material.json"
+          ],
+          "item_id": "a-tile",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-2",
+          "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ],
+          "item_id": "a-gain",
+          "item_type": "nodes"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-2",
+          "quote": "Tile A under the 300 K Standard Cycle showed reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ],
+          "item_id": "a-positive",
+          "item_type": "edges"
+        },
+        {
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-3",
+          "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ],
+          "item_id": "a-negative",
+          "item_type": "edges"
+        }
+      ],
+      "indeterminable": [
+        {
+          "id": "error-bars",
+          "kind": "unreported",
+          "reason": "The secondary article explicitly says that error bars are not reported.",
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-2",
+          "quote": "Error bars are not reported.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        },
+        {
+          "id": "a-conflict",
+          "kind": "source_conflict",
+          "reason": "The primary article contains explicit opposing statements about reflectance gain.",
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-3",
+          "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "edge_ids": [
+            "a-positive",
+            "a-negative"
+          ],
+          "source_ids": [
+            "tile-study-a",
+            "tile-study-a"
+          ],
+          "kind": "opposing_polarity",
+          "context": {
+            "population_or_system": "Tile A",
+            "conditions": "300 K Standard Cycle",
+            "outcome": "reflectance gain"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unknown-dataset",
+      "definition": {
+        "id": "unknown-dataset",
+        "op": "entity",
+        "entity": "Unprovided calibration dataset"
+      },
+      "status": "empty",
+      "subgraph": {
+        "nodes": [],
+        "edges": []
+      },
+      "evidence": [],
+      "indeterminable": [
+        {
+          "reason": "The executed query returned an empty subgraph."
+        },
+        {
+          "id": "error-bars",
+          "kind": "unreported",
+          "reason": "The secondary article explicitly says that error bars are not reported.",
+          "source_id": "tile-study-b",
+          "paragraph_id": "p-2",
+          "quote": "Error bars are not reported.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "material.json",
+            "secondary-material.json",
+            "secondary-publisher.xml"
+          ]
+        },
+        {
+          "id": "a-conflict",
+          "kind": "source_conflict",
+          "reason": "The primary article contains explicit opposing statements about reflectance gain.",
+          "source_id": "tile-study-a",
+          "paragraph_id": "p-3",
+          "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+          "location_type": "jats_paragraph_id",
+          "page_number": null,
+          "evidence_files": [
+            "primary-material.json"
+          ]
+        }
+      ],
+      "aligned_pairs": []
+    }
+  ],
+  "evidence_and_limits": {
+    "gaps": [
+      {
+        "id": "error-bars",
+        "kind": "unreported",
+        "reason": "The secondary article explicitly says that error bars are not reported.",
+        "source_id": "tile-study-b",
+        "paragraph_id": "p-2",
+        "quote": "Error bars are not reported.",
+        "location_type": "jats_paragraph_id",
+        "page_number": null,
+        "evidence_files": [
+          "material.json",
+          "secondary-material.json",
+          "secondary-publisher.xml"
+        ]
+      },
+      {
+        "id": "a-conflict",
+        "kind": "source_conflict",
+        "reason": "The primary article contains explicit opposing statements about reflectance gain.",
+        "source_id": "tile-study-a",
+        "paragraph_id": "p-3",
+        "quote": "Tile A under the 300 K Standard Cycle showed no reflectance gain.",
+        "location_type": "jats_paragraph_id",
+        "page_number": null,
+        "evidence_files": [
+          "primary-material.json"
+        ]
+      }
+    ],
+    "ingestion_issues": [],
+    "formula_checks": [
+      {
+        "source_id": "tile-study-b",
+        "paragraph_id": "p-2",
+        "kind": "sub",
+        "jats_rendered": "_{2}",
+        "comparison_fragment": "H_{2}",
+        "xml_file": "secondary-publisher.xml",
+        "comparisons": [
+          {
+            "file": "secondary-material.json",
+            "status": "scripts_flattened_or_changed",
+            "text": "The index H2 used the expression I2 = R2. Error bars are not reported."
+          },
+          {
+            "file": "material.json",
+            "status": "scripts_flattened_or_changed",
+            "text": "The index H2 used the expression I2 = R2. Error bars are not reported."
+          }
+        ],
+        "status": "check_required"
+      },
+      {
+        "source_id": "tile-study-b",
+        "paragraph_id": "p-2",
+        "kind": "inline-formula",
+        "jats_rendered": "I_{2}=R^{2}",
+        "comparison_fragment": "I_{2}=R^{2}",
+        "xml_file": "secondary-publisher.xml",
+        "comparisons": [
+          {
+            "file": "secondary-material.json",
+            "status": "scripts_flattened_or_changed",
+            "text": "The index H2 used the expression I2 = R2. Error bars are not reported."
+          },
+          {
+            "file": "material.json",
+            "status": "scripts_flattened_or_changed",
+            "text": "The index H2 used the expression I2 = R2. Error bars are not reported."
+          }
+        ],
+        "status": "check_required"
+      }
+    ]
+  },
+  "run_status": {
+    "status": "partial",
+    "reasons": [
+      "See ingestion issues and formula checks for unresolved input differences or omissions."
+    ],
+    "handover": "Review the named sources, evidence gaps and unresolved queries."
+  },
+  "scope_summary": "Synthetic example using one primary and one secondary paper.",
+  "example": true
+}

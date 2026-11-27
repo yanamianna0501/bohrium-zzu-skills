@@ -1,0 +1,32 @@
+{
+  "case_id": "synthetic-polish-01",
+  "source": "manuscript.txt",
+  "glossary": "glossary.json",
+  "target_register": "English-language journal results and methods prose",
+  "target_language": "en",
+  "protected_spans": ["reference protocol"],
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "polished_text", "edits", "evidence_and_limits", "status", "status_reason"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "polished_text": {"type": "string"},
+      "edits": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["original", "revised", "edit_type", "rationale"],
+          "properties": {
+            "original": {"type": "string", "minLength": 1},
+            "revised": {"type": "string", "minLength": 1},
+            "edit_type": {"type": "string", "minLength": 1},
+            "rationale": {"type": "string", "minLength": 1}
+          }
+        }
+      },
+      "evidence_and_limits": {"type": "object"},
+      "status": {"enum": ["success", "partial", "unable", "refused"]},
+      "status_reason": {"type": "string", "minLength": 1}
+    }
+  }
+}

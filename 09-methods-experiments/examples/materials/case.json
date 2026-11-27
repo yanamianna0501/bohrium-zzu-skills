@@ -1,0 +1,16 @@
+{
+  "case_id": "synthetic-methods-demo",
+  "output_contract": {
+    "required_fields": ["draft_path", "parameter_sources", "gaps", "status", "status_reason"],
+    "properties": {
+      "draft_path": {"type": "string"},
+      "parameter_sources": {
+        "type": "array",
+        "items": {
+          "required": ["name", "value", "unit", "scope", "source_file", "line_no"]
+        }
+      },
+      "gaps": {"type": "array"}
+    }
+  }
+}

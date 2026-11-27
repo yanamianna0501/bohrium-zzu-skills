@@ -1,0 +1,25 @@
+{
+  "case_id": "synthetic-ceramic-tiles-kg",
+  "example": true,
+  "input_files": [
+    "corpus-manifest.json",
+    "material.json",
+    "primary-material.json",
+    "secondary-material.json",
+    "secondary-publisher.xml"
+  ],
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "sources",
+      "nodes",
+      "edges",
+      "merged_aliases",
+      "non_merge_decisions",
+      "queries",
+      "evidence_and_limits",
+      "run_status",
+      "scope_summary"
+    ]
+  }
+}

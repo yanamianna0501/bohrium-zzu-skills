@@ -1,0 +1,36 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{natbib}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\title{A Synthetic Example}
+\author{Example Author}
+\begin{document}
+\maketitle
+\begin{abstract}
+This synthetic document demonstrates an equation and a two-column data table.
+\end{abstract}
+Equation~\eqref{eq:mean} defines the sample mean, using the notation of \citep{demo2026}.
+\begin{align}
+  \bar{x} &= \frac{1}{n}\sum_{i=1}^{n}x_i \label{eq:mean}
+\end{align}
+\begin{table}
+\centering
+\caption{Synthetic observations.}
+\label{tab:values}
+\begin{tabular}{lr}
+\toprule
+Group & Value \\
+\midrule
+A & 12 \\
+B & 18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{quote}
+The table uses synthetic values.
+\end{quote}
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}

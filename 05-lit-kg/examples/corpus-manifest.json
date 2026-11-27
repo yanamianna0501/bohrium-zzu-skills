@@ -1,0 +1,42 @@
+{
+  "example": true,
+  "sources": [
+    {
+      "source_id": "tile-study-a",
+      "role": "primary",
+      "metadata": {
+        "DOI": "10.0000/synthetic-tile-a",
+        "title": "Synthetic tile study A",
+        "authors": [
+          "A. Example"
+        ],
+        "license": "CC BY 4.0",
+        "sha256": "25e9dde72320c715423028f96a3f3d84c5cc74b3dae64679de84f5141d0d4e8b"
+      },
+      "files": {
+        "material": "primary-material.json"
+      }
+    },
+    {
+      "source_id": "tile-study-b",
+      "role": "secondary",
+      "metadata": {
+        "doi": "10.0000/synthetic-tile-b",
+        "title": "Synthetic tile study B",
+        "authors": [
+          "B. Example"
+        ],
+        "license": "CC BY 4.0",
+        "sha256": "140d80230fc25d1f44579080bc79f2f7b4d65bf5ad5cf62afc3cf7879b4c1115"
+      },
+      "files": [
+        {
+          "path": "secondary-material.json"
+        },
+        {
+          "path": "secondary-publisher.xml"
+        }
+      ]
+    }
+  ]
+}

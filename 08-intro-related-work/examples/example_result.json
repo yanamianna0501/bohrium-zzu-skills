@@ -1,0 +1,95 @@
+{
+  "synthetic_example": true,
+  "case_id": "synthetic-cold-start-routing",
+  "output_contract": {
+    "required": ["introduction", "related_work", "research_gaps", "contribution_alignment"],
+    "properties": {
+      "introduction": {"type": "string"},
+      "related_work": {"type": "string"},
+      "research_gaps": {"type": "array"},
+      "contribution_alignment": {"type": "array"}
+    }
+  },
+  "status": "success",
+  "introduction": "A newly opened depot needs demand estimates for its first week, when an archive of local orders is unavailable. Two established-depot forecasting evaluations score only sites with prior demand [@Aster2022; @Reed2024]. For these two studies, forecasting demand during a depot's first week remains unevaluated.\n\nWe estimate opening-week demand by weighting nearby established depots by travel time. On the first seven days of four held-out openings, this estimator records 8.4 orders/day mean absolute error, compared with 10.0 for an unweighted neighbor mean.",
+  "related_work": "### Sources of information for depot demand\n\nFixed-radius pooling borrows spatial observations [@Aster2022], whereas a depot-specific forecast relies on the target site's order history [@Reed2024]. Both evaluations use mean absolute error at established depots [@Aster2022; @Reed2024]. Their results address accuracy at known sites under their respective protocols. An opening-week split would evaluate deployment where no local order history is available.",
+  "comparisons": [
+    {
+      "claim": "Fixed-radius pooling borrows spatial observations [@Aster2022], whereas a depot-specific forecast relies on the target site's order history [@Reed2024].",
+      "group_ids": ["G2", "G3"],
+      "cite_keys": ["Aster2022", "Reed2024"]
+    },
+    {
+      "claim": "Both evaluations use mean absolute error at established depots [@Aster2022; @Reed2024].",
+      "group_ids": ["G4", "G5"],
+      "cite_keys": ["Aster2022", "Reed2024"]
+    }
+  ],
+  "research_gaps": [
+    {
+      "gap_id": "GAP1",
+      "claim": "For these two studies, forecasting demand during a depot's first week remains unevaluated.",
+      "classification": "evidence_backed",
+      "reasoning": "Both source protocols evaluate established depots. The excluded opening period leaves the first week outside their observed evidence.",
+      "support": [
+        {
+          "cite_key": "Aster2022",
+          "limitation_id": "L1",
+          "locator": "Evaluation, paragraph 2",
+          "excerpt": "Every evaluation depot was present in training. Newly opened depots were excluded."
+        },
+        {
+          "cite_key": "Reed2024",
+          "limitation_id": "L1",
+          "locator": "Limitations, paragraph 1",
+          "excerpt": "Evaluation uses known depots with at least twelve weeks of prior demand and contains no opening-period split."
+        }
+      ]
+    }
+  ],
+  "contributions": [
+    {
+      "contribution_id": "C1",
+      "claim": "We estimate opening-week demand by weighting nearby established depots by travel time.",
+      "claim_type": "method"
+    },
+    {
+      "contribution_id": "C2",
+      "claim": "On the first seven days of four held-out openings, this estimator records 8.4 orders/day mean absolute error, compared with 10.0 for an unweighted neighbor mean.",
+      "claim_type": "empirical"
+    }
+  ],
+  "contribution_alignment": [
+    {
+      "contribution_id": "C1",
+      "scope": "Opening-week estimation at new depots with travel-time information for established neighbors.",
+      "evidence": [
+        {
+          "evidence_id": "M1",
+          "source": "manuscript_facts.json",
+          "locator": "Section 2.1, paragraph 1",
+          "excerpt": "The estimator fits a weighted mean of demand at nearby established depots using travel-time weights determined before the target depot opens."
+        }
+      ]
+    },
+    {
+      "contribution_id": "C2",
+      "scope": "First seven days of the four held-out openings with the stated baseline and MAE unit.",
+      "evidence": [
+        {
+          "evidence_id": "E1",
+          "source": "manuscript_facts.json",
+          "locator": "Section 3.1, paragraph 2",
+          "excerpt": "The opening split holds out four depot openings and scores demand estimates during their first seven days against an unweighted neighbor mean."
+        },
+        {
+          "evidence_id": "R1",
+          "source": "manuscript_facts.json",
+          "locator": "Table 2, first-seven-days split, MAE column",
+          "excerpt": "Travel-time weighted mean: 8.4 orders/day MAE. Unweighted neighbor mean: 10.0 orders/day MAE."
+        }
+      ]
+    }
+  ],
+  "limitations": ["The reported MAE comparison covers the four synthetic depot openings and the one stated baseline."]
+}

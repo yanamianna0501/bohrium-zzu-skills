@@ -1,0 +1,23 @@
+{
+  "synthetic_example": true,
+  "facts": [
+    {
+      "evidence_id": "M1",
+      "kind": "method",
+      "locator": "Section 2.1, paragraph 1",
+      "excerpt": "The estimator fits a weighted mean of demand at nearby established depots using travel-time weights determined before the target depot opens."
+    },
+    {
+      "evidence_id": "E1",
+      "kind": "experiment",
+      "locator": "Section 3.1, paragraph 2",
+      "excerpt": "The opening split holds out four depot openings and scores demand estimates during their first seven days against an unweighted neighbor mean."
+    },
+    {
+      "evidence_id": "R1",
+      "kind": "table",
+      "locator": "Table 2, first-seven-days split, MAE column",
+      "excerpt": "Travel-time weighted mean: 8.4 orders/day MAE. Unweighted neighbor mean: 10.0 orders/day MAE."
+    }
+  ]
+}

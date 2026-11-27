@@ -1,0 +1,11 @@
+dataset:
+  name: SyntheticSignals
+  version: demo-v1
+  split:
+    train_size: 80
+    test_size: 20
+training:
+  learning_rate: 1e-3
+  epochs: 4
+  seed: 17
+  repeats: 1

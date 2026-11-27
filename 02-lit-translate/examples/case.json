@@ -1,0 +1,23 @@
+{
+  "case_id": "example-signal-filter",
+  "target_language": "zh-CN",
+  "source_file": "source.md",
+  "terminology": {
+    "Low-Pass Filter": "低通滤波器"
+  },
+  "output_contract": {
+    "required": ["case_id", "output_contract", "paragraphs", "glossary", "limitations", "status"],
+    "properties": {
+      "paragraphs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["sec_p_idx", "source", "translation", "locator", "notes"]
+        }
+      },
+      "glossary": {"type": "array"},
+      "limitations": {"type": "array"},
+      "status": {"type": "object", "required": ["state", "reason"]}
+    }
+  }
+}

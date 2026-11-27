@@ -1,0 +1,67 @@
+{
+  "example": true,
+  "case_id": "synthetic-layout-001",
+  "status": "partial",
+  "status_reason": "第 3 页为仅含图像且没有文本层的页面。",
+  "handoff": ["人工查看物理页 3 的 p3_b1 图像区域。"],
+  "document_file": "example_document.md",
+  "sections": [
+    {
+      "page": 1,
+      "block_id": "p1_b4",
+      "title": "A Synthetic Study of Reading Order",
+      "level": 1,
+      "paragraphs": [
+        {"block_id": "p1_b5", "text": "Abstract: synthetic text demonstrates reproducible left-to-right column extraction."},
+        {"block_ids": ["p1_b7", "p1_b3", "p1_b2", "p1_b6"], "text": "Left one: a complete sentence.\nLeft two: retain physical order.\nRight one: independent prose.\nRight two: ends the first band."},
+        {"block_id": "p1_b8", "text": "Methods: this single line intentionally spans the central gutter before a new section."},
+        {"block_ids": ["p1_b10", "p1_b12", "p1_b11", "p1_b9"], "text": "Left three: starts the second band.\nLeft four: ends left continuation.\nRight three: begins right continuation.\nRight four: final second-band line."}
+      ],
+      "footnotes": [{"block_id": "p1_b14", "text": "1. Fixture values are synthetic."}]
+    },
+    {
+      "page": 2,
+      "block_id": "p2_b2",
+      "title": "References",
+      "level": 1,
+      "paragraphs": [
+        {"block_id": "p2_b3", "text": "[1] Example record. Synthetic citation."},
+        {"block_id": "p2_b4", "text": "Formula fixture: x = 7."}
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "block_id": "p1_b16",
+      "caption": {"block_id": "p1_b13", "text": "Table 1. Synthetic measurements."},
+      "rows": [["Synthetic measurements", null], ["Group", "Value"], ["Alpha", "7"]],
+      "header_row": 1,
+      "merged_cells": [{"row": 0, "column": 0, "rowspan": 1, "colspan": 2}],
+      "uncertain_cells": [],
+      "markdown": "| Column 1 | Column 2 |\n| --- | --- |\n| Synthetic measurements |  |\n| Group | Value |\n| Alpha | 7 |",
+      "html": "<table>\n  <tr>\n    <td colspan=\"2\">Synthetic measurements</td>\n  </tr>\n  <tr>\n    <th>Group</th>\n    <th>Value</th>\n  </tr>\n  <tr>\n    <td>Alpha</td>\n    <td>7</td>\n  </tr>\n</table>"
+    }
+  ],
+  "parse_audit": {
+    "pages": [
+      {
+        "source_id": "synthetic.pdf", "page": 1, "status": "readable",
+        "printed_page": "41", "printed_page_differs": true,
+        "block_ids": ["p1_b4", "p1_b5", "p1_b7", "p1_b3", "p1_b2", "p1_b6", "p1_b8", "p1_b10", "p1_b12", "p1_b11", "p1_b9", "p1_b13", "p1_b16", "p1_b14"]
+      },
+      {
+        "source_id": "synthetic.pdf", "page": 2, "status": "readable",
+        "printed_page": "42", "printed_page_differs": true,
+        "block_ids": ["p2_b2", "p2_b3", "p2_b4"]
+      },
+      {
+        "source_id": "synthetic.pdf", "page": 3, "status": "unreadable",
+        "printed_page": null, "printed_page_differs": null, "block_ids": ["p3_b1"],
+        "reason": "zero_text_layer_image_page",
+        "regions": [{"block_id": "p3_b1", "bbox": [52, 57, 532, 737], "reason": "image_pixels_not_transcribed"}]
+      }
+    ],
+    "companions": ["example_document.md"]
+  }
+}

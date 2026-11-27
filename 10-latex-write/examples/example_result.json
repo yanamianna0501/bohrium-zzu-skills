@@ -1,0 +1,17 @@
+{
+  "example": true,
+  "case_id": "synthetic-latex-001",
+  "status": "partial",
+  "compiler_available": false,
+  "artifacts": {
+    "source": "fixed.tex",
+    "bibliography": "refs.bib"
+  },
+  "evidence": [
+    {"file": "fixed.tex", "line": 14, "change": "References eq:mean and cites demo2026"},
+    {"file": "fixed.tex", "line": 26, "change": "Restores the two-column row while retaining 12"}
+  ],
+  "limitations": [
+    "Illustrative static-only result. PDF, rendered layout and bibliography convergence remain unverified."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "synthetic_example": true,
+  "records": [
+    {
+      "cite_key": "Aster2022",
+      "title": "Fixed-radius pooling for depot demand",
+      "authors": ["Mira Aster"],
+      "year": 2022,
+      "venue": "Synthetic Logistics Series",
+      "problem": "Depot-level demand estimation",
+      "method": "Fixed-radius spatial pooling",
+      "dataset": "Established urban depots",
+      "metric": "Mean absolute error",
+      "limitations": [
+        {
+          "id": "L1",
+          "topic": "No held-out depot opening",
+          "locator": "Evaluation, paragraph 2",
+          "excerpt": "Every evaluation depot was present in training. Newly opened depots were excluded."
+        }
+      ]
+    },
+    {
+      "cite_key": "Reed2024",
+      "title": "Depot-specific forecasts from order histories",
+      "authors": ["Sam Reed", "Tomi Vale"],
+      "year": 2024,
+      "venue": "Synthetic Logistics Series",
+      "problem": "Depot-level demand estimation",
+      "method": "Depot-specific order history",
+      "dataset": "Established urban depots",
+      "metric": "Mean absolute error",
+      "limitations": [
+        {
+          "id": "L1",
+          "topic": "No held-out depot opening",
+          "locator": "Limitations, paragraph 1",
+          "excerpt": "Evaluation uses known depots with at least twelve weeks of prior demand and contains no opening-period split."
+        }
+      ]
+    }
+  ]
+}

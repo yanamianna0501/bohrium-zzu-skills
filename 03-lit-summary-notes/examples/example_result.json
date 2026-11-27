@@ -1,0 +1,122 @@
+{
+  "case_id": "synthetic-illuminance-01",
+  "paper_cards": [
+    {
+      "paper_id": "a",
+      "sections": [
+        {"sec_id": "s1", "title": "补偿灯膜能否降低照度预测误差", "parent_id": null, "status": "not_applicable", "reason": "全文题名下没有独立段落。"},
+        {"sec_id": "s2", "title": "装置与测量目的", "parent_id": "s1", "status": "covered", "note_ids": ["question"]},
+        {"sec_id": "s3", "title": "台架试验", "parent_id": "s1", "status": "covered", "note_ids": ["sample"]},
+        {"sec_id": "s4", "title": "误差计算", "parent_id": "s3", "status": "covered", "note_ids": ["method"]},
+        {"sec_id": "s5", "title": "误差与适用范围", "parent_id": "s1", "status": "covered", "note_ids": ["result", "limit"]}
+      ],
+      "comparison_fields": {
+        "research_question": {"status": "reported", "note_ids": ["question"]},
+        "data_sample": {"status": "reported", "note_ids": ["sample"]},
+        "methods_conditions": {"status": "reported", "note_ids": ["method", "sample"]},
+        "main_findings": {"status": "reported", "note_ids": ["result"]},
+        "limitations": {"status": "reported", "note_ids": ["limit"]}
+      },
+      "notes": [
+        {
+          "note_id": "question",
+          "statement": "研究检验补偿灯膜能否降低恒温箱内的照度预测误差。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s2", "para_id": "s2.p1", "page": 1, "quote": "本研究检验补偿灯膜能否降低恒温箱内的照度预测误差。"}]
+        },
+        {
+          "note_id": "sample",
+          "statement": "样本为输入照度固定在 200 lx 的 40 次独立台架测量。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s3", "para_id": "s3.p1", "page": 1, "quote": "样本包括 40 次独立台架测量，输入照度固定在 200 lx。"}]
+        },
+        {
+          "note_id": "method",
+          "statement": "在恒温条件下对同批测量比较补偿模型和未补偿基线，指标为均方根误差。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s4", "para_id": "s4.p1", "page": 1, "quote": "对同一批测量分别应用补偿模型和未补偿基线，只在恒温条件下计算均方根误差。"}]
+        },
+        {
+          "note_id": "result",
+          "statement": "补偿模型的均方根误差为 1.8 lx，未补偿基线为 2.4 lx。",
+          "judgment_source": "machine_extracted",
+          "concept": "均方根误差",
+          "aspect": "有补偿与对照的误差",
+          "anchors": [{"sec_id": "s5", "para_id": "s5.p1", "page": 2, "figure_id": "table:1", "quote": "补偿模型均方根误差为 1.8 lx，未补偿基线为 2.4 lx。"}]
+        },
+        {
+          "note_id": "limit",
+          "statement": "结果适用于 200 lx 恒温台架，变温条件尚未评估。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s5", "para_id": "s5.p2", "page": 2, "quote": "这些结果仅适用于 200 lx 的恒温台架。变温条件尚未评估。"}]
+        }
+      ]
+    },
+    {
+      "paper_id": "b",
+      "sections": [
+        {"sec_id": "s1", "title": "1. Question and Design", "parent_id": null, "status": "covered", "note_ids": ["question"]},
+        {"sec_id": "s2", "title": "2. Bench Records", "parent_id": null, "status": "covered", "note_ids": ["sample"]},
+        {"sec_id": "s3", "title": "2.1 Calibration Protocol", "parent_id": "s2", "status": "covered", "note_ids": ["method"]},
+        {"sec_id": "s4", "title": "3. Observations", "parent_id": null, "status": "covered", "note_ids": ["result"]},
+        {"sec_id": "s5", "title": "4. Transfer Conditions", "parent_id": null, "status": "covered", "note_ids": ["limit"]}
+      ],
+      "comparison_fields": {
+        "research_question": {"status": "reported", "note_ids": ["question"]},
+        "data_sample": {"status": "reported", "note_ids": ["sample"]},
+        "methods_conditions": {"status": "reported", "note_ids": ["method", "sample"]},
+        "main_findings": {"status": "reported", "note_ids": ["result"]},
+        "limitations": {"status": "reported", "note_ids": ["limit"]}
+      },
+      "notes": [
+        {
+          "note_id": "question",
+          "statement": "研究检验薄校正膜在温度循环条件下能否降低预测误差。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s1", "para_id": "s1.p1", "quote": "We ask whether a thin correction film lowers prediction error under temperature cycling."}]
+        },
+        {
+          "note_id": "sample",
+          "statement": "样本为输入照度 200 lx 下的 48 次独立台架试验。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s2", "para_id": "s2.p1", "quote": "The sample comprises 48 independent bench runs at an input of 200 lx."}]
+        },
+        {
+          "note_id": "method",
+          "statement": "在 15–25 °C 温度循环下用均方根误差比较校正膜与无膜对照。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s3", "para_id": "s3.p1", "quote": "We compared the correction film with a no-film control under a 15–25 °C cycle, using root mean square error (RMSE)."}]
+        },
+        {
+          "note_id": "result",
+          "statement": "校正膜与无膜对照的均方根误差分别为 2.9 lx 和 2.7 lx。",
+          "judgment_source": "machine_extracted",
+          "concept": "RMSE",
+          "aspect": "有补偿与对照的误差",
+          "anchors": [{"sec_id": "s4", "para_id": "s4.p1", "figure_id": "fig:1", "quote": "The correction film had an RMSE of 2.9 lx and the no-film control had an RMSE of 2.7 lx."}]
+        },
+        {
+          "note_id": "limit",
+          "statement": "试验未评价现场安装或 200 lx 以外的照度水平。",
+          "judgment_source": "machine_extracted",
+          "anchors": [{"sec_id": "s5", "para_id": "s5.p1", "quote": "The study did not evaluate field installations or illuminance levels other than 200 lx."}]
+        }
+      ]
+    }
+  ],
+  "knowledge_points": [
+    {
+      "concept": "root mean square error",
+      "aspect": "有补偿与对照的误差",
+      "members": [
+        {"paper_id": "a", "note_id": "result"},
+        {"paper_id": "b", "note_id": "result"}
+      ]
+    }
+  ],
+  "boundaries": [
+    {"paper_id": "a", "reason": "恒温台架与 B 篇温度循环的实验条件不同，组内保留各篇数据及顺序。"},
+    {"paper_id": "b", "reason": "纯文本没有源页码。无膜对照与 A 篇未补偿模型的设置需要在跨篇解释时保留。"}
+  ],
+  "run_status": {"status": "success"}
+}

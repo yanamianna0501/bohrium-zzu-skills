@@ -1,0 +1,17 @@
+{
+  "case_id": "synthetic-cold-start-routing",
+  "synthetic_example": true,
+  "target_language": "en",
+  "journal_format": "Markdown with Pandoc citation keys",
+  "literature_file": "literature.json",
+  "manuscript_file": "manuscript_facts.json",
+  "output_contract": {
+    "required": ["introduction", "related_work", "research_gaps", "contribution_alignment"],
+    "properties": {
+      "introduction": {"type": "string"},
+      "related_work": {"type": "string"},
+      "research_gaps": {"type": "array"},
+      "contribution_alignment": {"type": "array"}
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "status": "readable",
+  "segments": [
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 1
+      },
+      "text": "在 20 °C 下，过滤器甲降低出口浊度。"
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 2
+      },
+      "text": "Coating B increased surface reflectance at 45° incidence."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 3
+      },
+      "text": "Module C showed no significant difference in mean latency against Baseline C."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 4
+      },
+      "text": "Particle count correlated with flow rate across the sampled settings."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 1,
+        "section": "合成正文",
+        "paragraph": 5
+      },
+      "text": "Valve closure caused flow interruption in the bench circuit."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 6
+      },
+      "text": "Estimator F outperformed Estimator G on the validation split."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 7
+      },
+      "text": "Sensor G measured 12.5 mV at zero load."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 8
+      },
+      "text": "Film H exhibits anisotropy after curing."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 9
+      },
+      "text": "Pipeline I used median filtering before calibration."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 2,
+        "section": "合成正文",
+        "paragraph": 10
+      },
+      "text": "Model J predicts resonance frequency within the sampled load range."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 11
+      },
+      "text": "在屏蔽箱内，屏蔽层 K 抑制电磁串扰。"
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 12
+      },
+      "text": "Switch L activated backup power after a simulated outage."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 13
+      },
+      "text": "Trial M compares two codecs using identical inputs."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 14
+      },
+      "text": "Experiment N reported −0.42 kPa at the downstream port."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 3,
+        "section": "合成正文",
+        "paragraph": 15
+      },
+      "text": "Sample O was classified as an elastomer under the study taxonomy."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 16
+      },
+      "text": "支架 P 是夹具 Q 的组成部分。"
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 17
+      },
+      "text": "Coating R did not increase read range at 20 °C."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 18
+      },
+      "text": "Method S increased\nthroughput at fixed load."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 19,
+        "table": "Table S1",
+        "row": "T",
+        "column": "Share"
+      },
+      "text": "Label T was 8% in the synthetic cohort."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "section": "合成复核",
+        "paragraph": 20,
+        "figure": "Figure S2",
+        "panel": "A"
+      },
+      "text": "Run A returned 12 usable frames."
+    },
+    {
+      "location": {
+        "source_id": "synthetic-report",
+        "page": 4,
+        "table": "Table S3",
+        "row": "B",
+        "column": "Usable frames"
+      },
+      "text": "Run B returned 9 usable frames."
+    }
+  ]
+}

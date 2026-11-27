@@ -1,0 +1,39 @@
+{
+  "example": true,
+  "case_id": "synthetic-polish-01",
+  "polished_text": "Under the reference protocol, the recorded latency was 12.5 ms (p = 0.04), as shown in Fig. 2 and Table 1 [1]. This finding may support the link between the scheduler configuration and latency, but it does not prove causality.\n\nThe delay was calculated using the following formula $L = T_2 - T_1$ \\cite{synthetic-note}. The scheduler configuration was kept constant across all runs.\n",
+  "edits": [
+    {
+      "original": "Under the reference protocol, the latency made a record of 12.5 ms (p = 0.04), as shown in Fig. 2 and Table 1 [1].",
+      "revised": "Under the reference protocol, the recorded latency was 12.5 ms (p = 0.04), as shown in Fig. 2 and Table 1 [1].",
+      "edit_type": "Collocation",
+      "rationale": "Uses the conventional 'recorded latency' construction and retains the measured value, statistic and references."
+    },
+    {
+      "original": "This finding may give a support to the link between the scheduling setting and latency, but it does not prove causality.",
+      "revised": "This finding may support the link between the scheduler configuration and latency, but it does not prove causality.",
+      "edit_type": "Collocation and terminology",
+      "rationale": "Replaces 'give a support to' with 'support' and uses the glossary term. The hedge, association and explicit negation of proof are retained."
+    },
+    {
+      "original": "The delay was calculated by the following formula $L = T_2 - T_1$ \\cite{synthetic-note}.",
+      "revised": "The delay was calculated using the following formula $L = T_2 - T_1$ \\cite{synthetic-note}.",
+      "edit_type": "Collocation",
+      "rationale": "Uses 'calculated using' for the calculation method and preserves the equation and citation."
+    },
+    {
+      "original": "The scheduling setting was kept the same in all runs.",
+      "revised": "The scheduler configuration was kept constant across all runs.",
+      "edit_type": "Terminology and collocation",
+      "rationale": "Applies the glossary term and expresses constancy idiomatically while retaining the scope of all runs."
+    }
+  ],
+  "evidence_and_limits": {
+    "sentence_locations": ["paragraph 1, sentence 1", "paragraph 1, sentence 2", "paragraph 2, sentence 1", "paragraph 2, sentence 2"],
+    "terminology": ["scheduling setting → scheduler configuration in paragraph 1, sentence 2 and paragraph 2, sentence 2"],
+    "uncertainties": [],
+    "scope": "Synthetic example for validating language edits and preservation of source content."
+  },
+  "status": "success",
+  "status_reason": "Polishing and sentence-level comparison cover the complete example manuscript."
+}

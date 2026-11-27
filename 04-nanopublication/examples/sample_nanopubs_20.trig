@@ -1,0 +1,1079 @@
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ex: <https://example.org/nanopub/v1/> .
+
+<urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Head> {
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> np:hasAssertion <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> np:hasProvenance <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Provenance> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> np:hasPublicationInfo <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> {
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> ex:claim <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> rdf:subject <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#subject> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> rdf:predicate ex:decreases .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> rdf:object "出口浊度" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#subject> rdfs:label "过滤器甲" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#claim> ex:qualifier <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#qualifier-1> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#qualifier-1> rdf:value "在 20 °C 下" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Provenance> {
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> dct:creator <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-1> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-1> ex:position "1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> dct:creator <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-2> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#author-2> ex:position "2" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#Assertion> ex:evidence <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> rdf:value "在 20 °C 下，过滤器甲降低出口浊度。" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> ex:page "1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> ex:paragraph "1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#PublicationInfo> {
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> dct:identifier "urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7> prov:wasDerivedFrom <urn:nanopub:sha256:75ef609afcfdb27ddc64e245c9fc64dcbe0af9aed059e092969c1e8529ba8bf7#paper> .
+}
+
+<urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Head> {
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> np:hasAssertion <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> np:hasProvenance <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Provenance> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> np:hasPublicationInfo <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> {
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> ex:claim <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> rdf:subject <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#subject> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> rdf:predicate ex:increases .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> rdf:object "surface reflectance" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#subject> rdfs:label "Coating B" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#claim> ex:qualifier <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#qualifier-1> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#qualifier-1> rdf:value "at 45° incidence" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Provenance> {
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> dct:creator <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-1> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-1> ex:position "1" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> dct:creator <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-2> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#author-2> ex:position "2" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#Assertion> ex:evidence <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> rdf:value "Coating B increased surface reflectance at 45° incidence." .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> ex:page "1" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> ex:paragraph "2" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#PublicationInfo> {
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> dct:identifier "urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b> prov:wasDerivedFrom <urn:nanopub:sha256:c4368413aae36fd686b5cbef3ed04f9fddd7e2a4b91e242c78036d9345200a4b#paper> .
+}
+
+<urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Head> {
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> np:hasAssertion <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> np:hasProvenance <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Provenance> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> np:hasPublicationInfo <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> {
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> ex:claim <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> rdf:subject <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#subject> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> rdf:predicate ex:no_significant_difference .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> rdf:object "mean latency" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#subject> rdfs:label "Module C" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#claim> ex:qualifier <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#qualifier-1> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#qualifier-1> rdf:value "against Baseline C" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Provenance> {
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> dct:creator <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-1> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-1> ex:position "1" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> dct:creator <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-2> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#author-2> ex:position "2" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#Assertion> ex:evidence <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> rdf:value "Module C showed no significant difference in mean latency against Baseline C." .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> ex:page "1" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> ex:paragraph "3" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#PublicationInfo> {
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> dct:identifier "urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd> prov:wasDerivedFrom <urn:nanopub:sha256:adbb36e8aae62fc9ddeec9d5e50d6289fe97d24fe193e58faa35994df870d1dd#paper> .
+}
+
+<urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Head> {
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> np:hasAssertion <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> np:hasProvenance <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Provenance> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> np:hasPublicationInfo <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> {
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> ex:claim <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> rdf:subject <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#subject> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> rdf:predicate ex:associated_with .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> rdf:object "flow rate" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#subject> rdfs:label "Particle count" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#claim> ex:qualifier <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#qualifier-1> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#qualifier-1> rdf:value "across the sampled settings" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Provenance> {
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> dct:creator <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-1> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-1> ex:position "1" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> dct:creator <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-2> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#author-2> ex:position "2" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#Assertion> ex:evidence <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> rdf:value "Particle count correlated with flow rate across the sampled settings." .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> ex:page "1" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> ex:paragraph "4" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#PublicationInfo> {
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> dct:identifier "urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a> prov:wasDerivedFrom <urn:nanopub:sha256:ca643d35a32f9f6bb8df9b2ee8785454ed854faab196187590460cd5f804ae7a#paper> .
+}
+
+<urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Head> {
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> np:hasAssertion <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> np:hasProvenance <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Provenance> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> np:hasPublicationInfo <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> {
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> ex:claim <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> rdf:subject <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#subject> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> rdf:predicate ex:causes .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> rdf:object "flow interruption" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#subject> rdfs:label "Valve closure" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#claim> ex:qualifier <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#qualifier-1> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#qualifier-1> rdf:value "in the bench circuit" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Provenance> {
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> dct:creator <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-1> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-1> ex:position "1" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> dct:creator <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-2> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#author-2> ex:position "2" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#Assertion> ex:evidence <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> rdf:value "Valve closure caused flow interruption in the bench circuit." .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> ex:page "1" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> ex:paragraph "5" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#PublicationInfo> {
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> dct:identifier "urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80> prov:wasDerivedFrom <urn:nanopub:sha256:d0785aafaeda2b7d024282bba6bce42481f9e4c8c5c010a440526cd0f0d2ad80#paper> .
+}
+
+<urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Head> {
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> np:hasAssertion <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> np:hasProvenance <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Provenance> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> np:hasPublicationInfo <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> {
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> ex:claim <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> rdf:subject <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#subject> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> rdf:predicate ex:outperforms .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> rdf:object "Estimator G" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#subject> rdfs:label "Estimator F" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#claim> ex:qualifier <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#qualifier-1> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#qualifier-1> rdf:value "on the validation split" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Provenance> {
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> dct:creator <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-1> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-1> ex:position "1" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> dct:creator <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-2> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#author-2> ex:position "2" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#Assertion> ex:evidence <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> rdf:value "Estimator F outperformed Estimator G on the validation split." .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> ex:page "2" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> ex:paragraph "6" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#PublicationInfo> {
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> dct:identifier "urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d> prov:wasDerivedFrom <urn:nanopub:sha256:e5094275bfa4a16e191de8cde855d8586043225640833bf18aa589c1ff97f50d#paper> .
+}
+
+<urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Head> {
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> np:hasAssertion <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> np:hasProvenance <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Provenance> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> np:hasPublicationInfo <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> {
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> ex:claim <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> rdf:subject <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#subject> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> rdf:predicate ex:has_value .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> rdf:object "12.5 mV" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#subject> rdfs:label "Sensor G" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#claim> ex:qualifier <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#qualifier-1> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#qualifier-1> rdf:value "at zero load" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Provenance> {
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> dct:creator <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-1> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-1> ex:position "1" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> dct:creator <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-2> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#author-2> ex:position "2" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#Assertion> ex:evidence <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> rdf:value "Sensor G measured 12.5 mV at zero load." .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> ex:page "2" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> ex:paragraph "7" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#PublicationInfo> {
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> dct:identifier "urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3> prov:wasDerivedFrom <urn:nanopub:sha256:bd7f6bc8ee271609a7b82e9c9d20e92ccc3ba19e2da0c30aa5385549818991b3#paper> .
+}
+
+<urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Head> {
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> np:hasAssertion <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> np:hasProvenance <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Provenance> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> np:hasPublicationInfo <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> {
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> ex:claim <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> rdf:subject <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#subject> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> rdf:predicate ex:has_property .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> rdf:object "anisotropy" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#subject> rdfs:label "Film H" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#claim> ex:qualifier <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#qualifier-1> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#qualifier-1> rdf:value "after curing" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Provenance> {
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> dct:creator <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-1> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-1> ex:position "1" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> dct:creator <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-2> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#author-2> ex:position "2" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#Assertion> ex:evidence <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> rdf:value "Film H exhibits anisotropy after curing." .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> ex:page "2" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> ex:paragraph "8" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#PublicationInfo> {
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> dct:identifier "urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6> prov:wasDerivedFrom <urn:nanopub:sha256:2595b36f604d46c61ae80dc182b8778982559c17fb1e457fcf09d2587d45f6f6#paper> .
+}
+
+<urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Head> {
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> np:hasAssertion <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> np:hasProvenance <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Provenance> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> np:hasPublicationInfo <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> {
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> ex:claim <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> rdf:subject <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#subject> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> rdf:predicate ex:uses .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> rdf:object "median filtering" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#subject> rdfs:label "Pipeline I" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#claim> ex:qualifier <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#qualifier-1> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#qualifier-1> rdf:value "before calibration" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Provenance> {
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> dct:creator <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-1> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-1> ex:position "1" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> dct:creator <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-2> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#author-2> ex:position "2" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#Assertion> ex:evidence <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> rdf:value "Pipeline I used median filtering before calibration." .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> ex:page "2" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> ex:paragraph "9" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#PublicationInfo> {
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> dct:identifier "urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e> prov:wasDerivedFrom <urn:nanopub:sha256:1c777d2b0e78e8ce79980b1d0f7df412587b9663521c47462e1a6b987856e56e#paper> .
+}
+
+<urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Head> {
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> np:hasAssertion <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> np:hasProvenance <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Provenance> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> np:hasPublicationInfo <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> {
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> ex:claim <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> rdf:subject <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#subject> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> rdf:predicate ex:predicts .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> rdf:object "resonance frequency" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#subject> rdfs:label "Model J" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#claim> ex:qualifier <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#qualifier-1> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#qualifier-1> rdf:value "within the sampled load range" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Provenance> {
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> dct:creator <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-1> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-1> ex:position "1" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> dct:creator <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-2> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#author-2> ex:position "2" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#Assertion> ex:evidence <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> rdf:value "Model J predicts resonance frequency within the sampled load range." .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> ex:page "2" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> ex:paragraph "10" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#PublicationInfo> {
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> dct:identifier "urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755> prov:wasDerivedFrom <urn:nanopub:sha256:ec9dd5748313daf865c050428ea6386cad19e3793247be70724cfef2c2121755#paper> .
+}
+
+<urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Head> {
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> np:hasAssertion <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> np:hasProvenance <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Provenance> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> np:hasPublicationInfo <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> {
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> ex:claim <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> rdf:subject <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#subject> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> rdf:predicate ex:inhibits .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> rdf:object "电磁串扰" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#subject> rdfs:label "屏蔽层 K" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#claim> ex:qualifier <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#qualifier-1> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#qualifier-1> rdf:value "在屏蔽箱内" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Provenance> {
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> dct:creator <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-1> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-1> ex:position "1" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> dct:creator <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-2> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#author-2> ex:position "2" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#Assertion> ex:evidence <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> rdf:value "在屏蔽箱内，屏蔽层 K 抑制电磁串扰。" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> ex:page "3" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> ex:paragraph "11" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#PublicationInfo> {
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> dct:identifier "urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94> prov:wasDerivedFrom <urn:nanopub:sha256:3fe80484f20437206eec6cc8c8072b7fd26db84260f173184a60f173714ecd94#paper> .
+}
+
+<urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Head> {
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> np:hasAssertion <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> np:hasProvenance <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Provenance> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> np:hasPublicationInfo <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> {
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> ex:claim <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> rdf:subject <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#subject> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> rdf:predicate ex:activates .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> rdf:object "backup power" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#subject> rdfs:label "Switch L" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#claim> ex:qualifier <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#qualifier-1> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#qualifier-1> rdf:value "after a simulated outage" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Provenance> {
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> dct:creator <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-1> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-1> ex:position "1" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> dct:creator <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-2> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#author-2> ex:position "2" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#Assertion> ex:evidence <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> rdf:value "Switch L activated backup power after a simulated outage." .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> ex:page "3" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> ex:paragraph "12" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#PublicationInfo> {
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> dct:identifier "urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc> prov:wasDerivedFrom <urn:nanopub:sha256:c9e87d86bdfca069f75a0e8f6d70e9ff6a837f5fa06fbeab5c021d0c63dff8bc#paper> .
+}
+
+<urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Head> {
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> np:hasAssertion <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> np:hasProvenance <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Provenance> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> np:hasPublicationInfo <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> {
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> ex:claim <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> rdf:subject <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#subject> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> rdf:predicate ex:compares .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> rdf:object "two codecs" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#subject> rdfs:label "Trial M" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#claim> ex:qualifier <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#qualifier-1> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#qualifier-1> rdf:value "using identical inputs" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Provenance> {
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> dct:creator <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-1> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-1> ex:position "1" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> dct:creator <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-2> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#author-2> ex:position "2" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#Assertion> ex:evidence <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> rdf:value "Trial M compares two codecs using identical inputs." .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> ex:page "3" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> ex:paragraph "13" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#PublicationInfo> {
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> dct:identifier "urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2> prov:wasDerivedFrom <urn:nanopub:sha256:49e47edff2a65cb17ec8109f7fde89d932a8800cb068895b2b9d3c9c6d6ff1a2#paper> .
+}
+
+<urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Head> {
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> np:hasAssertion <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> np:hasProvenance <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Provenance> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> np:hasPublicationInfo <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> {
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> ex:claim <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> rdf:subject <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#subject> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> rdf:predicate ex:reports .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> rdf:object "−0.42 kPa" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#subject> rdfs:label "Experiment N" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#claim> ex:qualifier <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#qualifier-1> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#qualifier-1> rdf:value "at the downstream port" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Provenance> {
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> dct:creator <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-1> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-1> ex:position "1" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> dct:creator <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-2> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#author-2> ex:position "2" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#Assertion> ex:evidence <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> rdf:value "Experiment N reported −0.42 kPa at the downstream port." .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> ex:page "3" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> ex:paragraph "14" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#PublicationInfo> {
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> dct:identifier "urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410> prov:wasDerivedFrom <urn:nanopub:sha256:44e0528eb0c3c26a7c76e7b95b6a803e2edc6445194c1fb4deafb2026a059410#paper> .
+}
+
+<urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Head> {
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> np:hasAssertion <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> np:hasProvenance <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Provenance> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> np:hasPublicationInfo <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> {
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> ex:claim <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> rdf:subject <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#subject> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> rdf:predicate ex:is_a .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> rdf:object "an elastomer" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#subject> rdfs:label "Sample O" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#claim> ex:qualifier <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#qualifier-1> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#qualifier-1> rdf:value "under the study taxonomy" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Provenance> {
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> dct:creator <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-1> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-1> ex:position "1" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> dct:creator <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-2> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#author-2> ex:position "2" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#Assertion> ex:evidence <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> rdf:value "Sample O was classified as an elastomer under the study taxonomy." .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> ex:page "3" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> ex:paragraph "15" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> ex:section "合成正文" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#PublicationInfo> {
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> dct:identifier "urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb> prov:wasDerivedFrom <urn:nanopub:sha256:56bf957959047db8565062c6c4d2f945533958f438041627eabc2b056cb66ecb#paper> .
+}
+
+<urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Head> {
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> np:hasAssertion <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> np:hasProvenance <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Provenance> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> np:hasPublicationInfo <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> {
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> ex:claim <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> rdf:subject <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#subject> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> rdf:predicate ex:part_of .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> rdf:object "夹具 Q" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#subject> rdfs:label "支架 P" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#subject> ex:part_of "夹具 Q" .
+}
+
+<urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Provenance> {
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> dct:creator <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-1> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-1> ex:position "1" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> dct:creator <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-2> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#author-2> ex:position "2" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#Assertion> ex:evidence <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> rdf:value "支架 P 是夹具 Q 的组成部分。" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> ex:page "4" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> ex:paragraph "16" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> ex:section "合成复核" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#PublicationInfo> {
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> dct:identifier "urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870> prov:wasDerivedFrom <urn:nanopub:sha256:97e060933cafddd908d03a346250d137144ee7739919157034c206f4b30c2870#paper> .
+}
+
+<urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Head> {
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> np:hasAssertion <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> np:hasProvenance <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Provenance> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> np:hasPublicationInfo <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> {
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> ex:claim <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> rdf:subject <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#subject> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> rdf:predicate ex:increases .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> rdf:object "read range" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> ex:polarity "negated" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#subject> rdfs:label "Coating R" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#claim> ex:qualifier <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#qualifier-1> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#qualifier-1> rdf:value "at 20 °C" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Provenance> {
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> dct:creator <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-1> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-1> ex:position "1" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> dct:creator <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-2> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#author-2> ex:position "2" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#Assertion> ex:evidence <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> rdf:value "Coating R did not increase read range at 20 °C." .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> ex:page "4" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> ex:paragraph "17" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> ex:section "合成复核" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#PublicationInfo> {
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> dct:identifier "urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32> prov:wasDerivedFrom <urn:nanopub:sha256:8b5aab547a233b5fc016d58412f141584c95d46ea1844fc76541c15eace6ba32#paper> .
+}
+
+<urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Head> {
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> np:hasAssertion <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> np:hasProvenance <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Provenance> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> np:hasPublicationInfo <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> {
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> ex:claim <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> rdf:subject <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#subject> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> rdf:predicate ex:increases .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> rdf:object "throughput" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#subject> rdfs:label "Method S" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#claim> ex:qualifier <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#qualifier-1> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#qualifier-1> rdf:value "at fixed load" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Provenance> {
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> dct:creator <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-1> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-1> ex:position "1" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> dct:creator <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-2> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#author-2> ex:position "2" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#Assertion> ex:evidence <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> rdf:value "Method S increased throughput at fixed load." .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> ex:page "4" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> ex:paragraph "18" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> ex:section "合成复核" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#evidence-1> ex:source_id "synthetic-report" .
+}
+
+<urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#PublicationInfo> {
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> dct:identifier "urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794> prov:wasDerivedFrom <urn:nanopub:sha256:dd9bf8cc4bb8209304606c14ab0841b0ccb6cbbfbe02d1d9741c1c0cd4c95794#paper> .
+}
+
+<urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Head> {
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> np:hasAssertion <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> np:hasProvenance <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Provenance> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> np:hasPublicationInfo <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> {
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> ex:claim <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> rdf:subject <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#subject> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> rdf:predicate ex:has_value .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> rdf:object "8%" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#subject> rdfs:label "Label T" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#claim> ex:qualifier <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#qualifier-1> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#qualifier-1> rdf:value "in the synthetic cohort" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Provenance> {
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> ex:evidenceType "direct_evidence" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> ex:confidenceBasis "示例。源文直接报告该命题，适用范围见限定条件。" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> dct:creator <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-1> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-1> ex:position "1" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> dct:creator <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-2> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#author-2> ex:position "2" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#Assertion> ex:evidence <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> rdf:value "Label T was 8% in the synthetic cohort." .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:column "Share" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:page "4" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:paragraph "19" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:row "T" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:section "合成复核" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:source_id "synthetic-report" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#evidence-1> ex:table "Table S1" .
+}
+
+<urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#PublicationInfo> {
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> dct:identifier "urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10> prov:wasDerivedFrom <urn:nanopub:sha256:601c6b69e58d84dcf9552b3cecf5b9f320a1aeeda78b1cfa10c763fbbb42fc10#paper> .
+}
+
+<urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Head> {
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> rdf:type np:Nanopublication .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> np:hasAssertion <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> np:hasProvenance <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Provenance> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> np:hasPublicationInfo <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#PublicationInfo> .
+}
+
+<urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> {
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:claim <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> rdf:type rdf:Statement .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> rdf:subject <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#subject> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> rdf:predicate ex:outperforms .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> rdf:object "Run B" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> ex:polarity "affirmed" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#subject> rdfs:label "Run A" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#claim> ex:qualifier <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#qualifier-1> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#qualifier-1> rdf:value "for usable frame count in the two reported runs" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#qualifier-1> ex:position "1" .
+}
+
+<urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Provenance> {
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> prov:wasDerivedFrom <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:evidenceType "indirect_inference" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:confidenceBasis "示例。两个可核验的计数支持这两个运行之间的描述性比较。" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> rdf:type prov:Entity .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> dct:title "脱敏合成报告 · 仪器与分析记录" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:inferenceBasis "Figure S2A 和 Table S3 分别报告 12 帧和 9 帧。12 大于 9，因此在可用帧数这一指标上 Run A 更高。未检验可重复性或显著性。" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> dct:identifier "urn:example:synthetic-report:v1" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> dct:issued "2025" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> ex:version "v1-synthetic" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> ex:dataSource "脱敏合成实验台账" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> dct:creator <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-1> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-1> rdfs:label "合成作者 A" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-1> ex:position "1" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> dct:creator <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-2> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-2> rdfs:label "合成作者 B" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#author-2> ex:position "2" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:evidence <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> prov:wasDerivedFrom <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> rdf:value "Run A returned 12 usable frames." .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:position "1" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:figure "Figure S2" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:page "4" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:panel "A" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:paragraph "20" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:section "合成复核" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-1> ex:source_id "synthetic-report" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#Assertion> ex:evidence <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> prov:wasDerivedFrom <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> rdf:value "Run B returned 9 usable frames." .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:position "2" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:column "Usable frames" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:page "4" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:row "B" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:source_id "synthetic-report" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#evidence-2> ex:table "Table S3" .
+}
+
+<urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#PublicationInfo> {
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> dct:identifier "urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> dct:conformsTo ex:profile .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> ex:digestAlgorithm "sha256-canonical-json-v1" .
+  <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c> prov:wasDerivedFrom <urn:nanopub:sha256:2200ff906f610af575eabe126c7bd03946e3af5abeb44d8377e947433514763c#paper> .
+}

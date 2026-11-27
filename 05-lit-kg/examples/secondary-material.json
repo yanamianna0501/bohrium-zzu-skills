@@ -1,0 +1,18 @@
+{
+  "example": true,
+  "article": {
+    "source_id": "tile-study-b",
+    "metadata": {
+      "doi": "10.0000/synthetic-tile-b",
+      "title": "Synthetic tile study B",
+      "authors": [
+        "B. Example"
+      ],
+      "license": "CC BY 4.0"
+    },
+    "paragraph_index": {
+      "p-1": "We used diffuse reflectance spectroscopy (method:DRS) on Tile B under the Standard Cycle at 320 K.",
+      "p-2": "The index H2 used the expression I2 = R2. Error bars are not reported."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "synthetic-illuminance-01",
+  "inputs": [
+    {"paper_id": "a", "path": "paper-a.md"},
+    {"paper_id": "b", "path": "paper-b.txt"}
+  ],
+  "output_contract": {
+    "type": "object",
+    "required": ["case_id", "paper_cards", "knowledge_points", "boundaries", "run_status"],
+    "properties": {
+      "case_id": {"type": "string"},
+      "paper_cards": {"type": "array", "minItems": 2},
+      "knowledge_points": {"type": "array"},
+      "boundaries": {"type": "array"},
+      "run_status": {
+        "type": "object",
+        "required": ["status"],
+        "properties": {
+          "status": {"enum": ["success", "partial", "unable_to_determine", "refused"]}
+        }
+      }
+    }
+  }
+}
