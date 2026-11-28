@@ -38,12 +38,13 @@
 
 ## 本地示例
 
-从题目目录运行以下命令。生成文件位于示例运行目录 `work/`，打包时仅使用交付文件。合成样例标有 `example: true`。
+从题目目录运行以下命令。生成文件位于示例运行目录 `work/`，打包时仅使用交付文件。合成样例标有 `example: true`，其中出版 XML 原样保存在 `examples/secondary_publisher_xml.txt`，由 `make_fixture.py` 物化到工作目录以兼容 Skill 打包规范。
 
 ```bash
-python scripts/ingest_corpus.py --input-dir examples --output work/corpus-index.json
+python examples/make_fixture.py work/inputs
+python scripts/ingest_corpus.py --input-dir work/inputs --output work/corpus-index.json
 python scripts/kg_query_and_audit.py build --corpus work/corpus-index.json --draft examples/example_draft.json --output work/result.json
-python scripts/kg_query_and_audit.py audit --input-dir examples --result work/result.json
+python scripts/kg_query_and_audit.py audit --input-dir work/inputs --result work/result.json
 python examples/run_selftest.py
 ```
 

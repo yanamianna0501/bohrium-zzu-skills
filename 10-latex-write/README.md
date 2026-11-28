@@ -48,4 +48,4 @@ python examples/run_selftest.py
 
 ### 示例结果
 
-[case.json](examples/case.json)、[task.md](examples/task.md)、[example_result.json](examples/example_result.json) 是合成示例。样例 `broken.tex` 包含未闭合环境、缺标签、缺引文、错列、缺宏包和错误的 `hyperref` 顺序。`fixed.tex` 对应静检全过。无 TeX 时运行清单标记 `compiler_available=false`、`compiled=false`、`pdf=null`、`status=partial`，且仍记录静检和源码差异。[synthetic.log](examples/synthetic.log) 是人工构造的解析回归数据。自测覆盖静检、日志解析、无引擎 CLI、契约校验及多遍调度。安装样例所需 TeX 工具与依赖时，还会自动执行真实编译集成测试。
+[case.json](examples/case.json)、[task.md](examples/task.md)、[example_result.json](examples/example_result.json) 是合成示例。样例 `broken.tex` 包含未闭合环境、缺标签、缺引文、错列、缺宏包和错误的 `hyperref` 顺序。`fixed.tex` 对应静检全过。无 TeX 时运行清单标记 `compiler_available=false`、`compiled=false`、`pdf=null`、`status=partial`，且仍记录静检和源码差异。[synthetic_log.txt](examples/synthetic_log.txt) 是人工构造的解析回归数据。自测覆盖静检、日志解析、无引擎 CLI、契约校验及多遍调度。安装样例所需 TeX 工具与依赖时，还会自动执行真实编译集成测试。

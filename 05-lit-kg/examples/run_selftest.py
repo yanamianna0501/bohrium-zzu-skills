@@ -14,8 +14,16 @@ sys.dont_write_bytecode = True
 EXAMPLES = Path(__file__).resolve().parent
 SCRIPTS = EXAMPLES.parent / "scripts"
 sys.path.insert(0, str(SCRIPTS))
+sys.path.insert(0, str(EXAMPLES))
 from ingest_corpus import load_corpus, read_json
 from kg_query_and_audit import audit, audit_artifacts, compile_result
+from make_fixture import prepare_inputs
+
+
+def remove_directory(directory):
+    for child in directory.iterdir():
+        child.unlink()
+    directory.rmdir()
 
 
 @contextmanager
@@ -26,22 +34,23 @@ def test_directory():
     try:
         yield directory
     finally:
-        for child in directory.iterdir():
-            child.unlink()
-        directory.rmdir()
+        remove_directory(directory)
 
 
 class LiteratureGraphTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.corpus = load_corpus(EXAMPLES)
+        cls.inputs_dir = EXAMPLES.parent / f".kg-fixture-{uuid4().hex}"
+        prepare_inputs(cls.inputs_dir)
+        cls.addClassCleanup(remove_directory, cls.inputs_dir)
+        cls.corpus = load_corpus(cls.inputs_dir)
         cls.draft = read_json(EXAMPLES / "example_draft.json")
         cls.result = compile_result(cls.corpus, cls.draft)
 
     def copy_inputs(self, destination):
         case = self.corpus["case"]
         for name in ["case.json", "task.md", *case["input_files"]]:
-            shutil.copyfile(EXAMPLES / name, Path(destination) / name)
+            shutil.copyfile(self.inputs_dir / name, Path(destination) / name)
 
     def test_two_isolated_sources_with_overlapping_paragraph_ids(self):
         documents = self.corpus["documents"]
@@ -511,10 +520,10 @@ class LiteratureGraphTest(unittest.TestCase):
             index = Path(directory) / "index.json"
             result = Path(directory) / "result.json"
             commands = [
-                [SCRIPTS / "ingest_corpus.py", "--input-dir", EXAMPLES, "--output", index],
+                [SCRIPTS / "ingest_corpus.py", "--input-dir", self.inputs_dir, "--output", index],
                 [SCRIPTS / "kg_query_and_audit.py", "build", "--corpus", index,
                  "--draft", EXAMPLES / "example_draft.json", "--output", result],
-                [SCRIPTS / "kg_query_and_audit.py", "audit", "--input-dir", EXAMPLES, "--result", result],
+                [SCRIPTS / "kg_query_and_audit.py", "audit", "--input-dir", self.inputs_dir, "--result", result],
             ]
             for command in commands:
                 run = subprocess.run([sys.executable, *map(str, command)], capture_output=True, text=True)

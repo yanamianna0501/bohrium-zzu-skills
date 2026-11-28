@@ -59,7 +59,7 @@ class Files(unittest.TestCase):
 
 class ParserTests(Files):
     def test_bibtex_ris_doi_and_homonym(self):
-        report = read_and_merge([EXAMPLES / "library.bib", EXAMPLES / "library.ris"])
+        report = read_and_merge([EXAMPLES / "library.bib", EXAMPLES / "library_ris.txt"])
         self.assertEqual(report["input_record_count"], 5)
         self.assertEqual(len(report["merged_records"]), 4)
         combined = report["merged_records"][0]
@@ -69,6 +69,11 @@ class ParserTests(Files):
         self.assertEqual(combined["merge_reasons"][0]["basis"], ["normalized_doi"])
         self.assertEqual(combined["alternate_title"], "Calibration of reflectance for microporous tiles")
         self.assertEqual(report["ambiguous_candidates"][0]["keys"], ["tile2019", "zhang2022"])
+        ris_copy = self.fixture("library.ris", (EXAMPLES / "library_ris.txt").read_bytes())
+        ris_report = read_and_merge([EXAMPLES / "library.bib", ris_path := ris_copy])
+        self.assertEqual(len(ris_report["merged_records"]), 4)
+        self.assertEqual(set(ris_report["merged_records"][0]["aliases"]), {"tile2019", "tile_ris"})
+        self.assertEqual(ris_report["merged_records"][0]["merge_reasons"][0]["added_sources"][0]["file"], ris_path.name)
 
     def test_nested_bibtex_and_partial_recovery(self):
         fixture = self.fixture("nested.bib", r'''
@@ -415,7 +420,7 @@ class SyncTests(unittest.TestCase):
 
 class EndToEndTests(Files):
     def test_case_example_and_both_cli_entrypoints(self):
-        self.cli("ref_parser_converter.py", EXAMPLES / "library.bib", EXAMPLES / "library.ris",
+        self.cli("ref_parser_converter.py", EXAMPLES / "library.bib", EXAMPLES / "library_ris.txt",
                  "--output", "library.json", "--export", "refs.bib", "--style", "bibtex")
         self.cli("sync_and_verify_citations.py", "sync", EXAMPLES / "manuscript.md",
                  "--library", "library.json", "--plan", EXAMPLES / "edit_plan.json", "--prune-unused",

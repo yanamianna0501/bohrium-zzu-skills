@@ -3,7 +3,7 @@
   "example": true,
   "target_style": "GB/T 7714—2015 顺序编码",
   "manuscript": "manuscript.md",
-  "libraries": ["library.bib", "library.ris"],
+  "libraries": ["library.bib", "library_ris.txt"],
   "source_excerpts": "source_excerpts.md",
   "output_contract": {
     "type": "object",

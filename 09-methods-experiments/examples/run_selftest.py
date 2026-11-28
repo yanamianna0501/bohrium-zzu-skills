@@ -13,19 +13,29 @@ from uuid import uuid4
 
 sys.dont_write_bytecode = True
 EXAMPLES = Path(__file__).resolve().parent
-MATERIALS = EXAMPLES / "materials"
 SCRIPTS = EXAMPLES.parent / "scripts"
 sys.path.insert(0, str(SCRIPTS))
+sys.path.insert(0, str(EXAMPLES))
 
 import extract_experiment_facts as extractor
+from make_materials import prepare_materials
 from verify_methods_draft import load_json, verify
+
+
+def remove_directory(directory):
+    for child in directory.iterdir():
+        child.unlink()
+    directory.rmdir()
 
 
 class MethodsSkillTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.inventory = extractor.fact_inventory(MATERIALS)
-        cls.case = json.loads((MATERIALS / "case.json").read_text(encoding="utf-8"))
+        cls.materials = EXAMPLES.parent / f".materials-selftest-{uuid4().hex}"
+        prepare_materials(cls.materials)
+        cls.addClassCleanup(remove_directory, cls.materials)
+        cls.inventory = extractor.fact_inventory(cls.materials)
+        cls.case = json.loads((cls.materials / "case.json").read_text(encoding="utf-8"))
         cls.result = json.loads((EXAMPLES / "example_result.json").read_text(encoding="utf-8"))
         cls.draft = (EXAMPLES / "example_draft.md").read_text(encoding="utf-8")
 
@@ -88,7 +98,7 @@ class MethodsSkillTest(unittest.TestCase):
             ("run.csv", ".csv", "run_id,learning_rate,epoch,accuracy\nA,0.01,1,0.5\nB,0.02,2,0.6\n"),
         ]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            inventory = extractor.fact_inventory(MATERIALS)
+            inventory = extractor.fact_inventory(self.materials)
         self.assertEqual(inventory["conflicts"], [])
         facts = [(fact["name"], fact["scope"]) for fact in inventory["facts"]]
         self.assertEqual(facts, [("learning_rate", "model_a"), ("learning_rate", "model_b"),
@@ -122,7 +132,7 @@ class MethodsSkillTest(unittest.TestCase):
     def test_verify_ratio_and_scientific_notation(self):
         materials = [("split.json", ".json", '{\n  "train_ratio": 0.8\n}\n')]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            other = extractor.fact_inventory(MATERIALS)
+            other = extractor.fact_inventory(self.materials)
         inventory = dict(self.inventory, facts=self.inventory["facts"] + other["facts"])
         draft = self.draft.replace("本次运行学习率为 0.0005", "本次运行学习率为 5 × 10^{−4}")
         draft = draft.replace("测试集样本数为 20。", "测试集样本数为 20。训练集比例为 80%。")
@@ -151,14 +161,14 @@ class MethodsSkillTest(unittest.TestCase):
         self.assertIn({"code": "section_missing_or_empty", "section": "controls"}, report["errors"])
 
     def test_missing_and_broken_materials_degrade(self):
-        inventory = extractor.fact_inventory(MATERIALS / "absent")
+        inventory = extractor.fact_inventory(self.materials / "absent")
         self.assertEqual(inventory["status"], "undetermined")
         self.assertEqual(inventory["facts"], [])
         self.assertTrue({"materials", "dataset_version", "command"} <= {gap["item"] for gap in inventory["gaps"]})
         materials = [("broken.json", ".json", '{"unclosed":'),
                      ("config.yaml", ".yaml", "seed: 17\n")]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            inventory = extractor.fact_inventory(MATERIALS)
+            inventory = extractor.fact_inventory(self.materials)
         self.assertEqual(inventory["status"], "partial")
         self.assertEqual(inventory["facts"][0]["value"], 17)
         self.assertEqual(inventory["issues"][0]["source_file"], "broken.json")
@@ -191,7 +201,7 @@ class MethodsSkillTest(unittest.TestCase):
                       self.audit(result=result)["errors"])
 
     def test_empty_input_requires_undetermined(self):
-        inventory = extractor.fact_inventory(MATERIALS / "absent")
+        inventory = extractor.fact_inventory(self.materials / "absent")
         draft = "\n".join([
             "## 方法步骤", "未获得方法材料。", "## 实验设置", "未获得运行条件。",
             "## 参数与来源", "未报告。", "## 数据集与划分", "未报告。",
@@ -248,7 +258,7 @@ class MethodsSkillTest(unittest.TestCase):
                       "run_id=A phase=eval lr=0.03\nrun_id=A phase=train lr=0.04\n"
                       "run_id=C Namespace(lr=0.05, seed=17)\n")]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            inventory = extractor.fact_inventory(MATERIALS)
+            inventory = extractor.fact_inventory(self.materials)
         self.assertEqual([(conflict["name"], conflict["scope"]) for conflict in inventory["conflicts"]],
                          [("learning_rate", "run_a.phase_train")])
         facts = [fact for fact in inventory["facts"] if fact["name"] in {"learning_rate", "seed"}]
@@ -261,7 +271,7 @@ class MethodsSkillTest(unittest.TestCase):
     def test_prose_cannot_claim_another_runs_value_or_treat_defaults_as_actual(self):
         materials = [("mixed.log", ".log", "run_id=A lr=0.0005\nrun_id=B Namespace(lr=0.0007)\n")]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            other = extractor.fact_inventory(MATERIALS)
+            other = extractor.fact_inventory(self.materials)
         inventory = dict(self.inventory, facts=self.inventory["facts"] + other["facts"])
         draft = self.draft.replace("## 待作者确认缺口清单",
                                    "| run_a.learning_rate | 0.0005 | — | run_a | mixed.log:L1 |\n"
@@ -283,7 +293,7 @@ class MethodsSkillTest(unittest.TestCase):
         root = EXAMPLES / f".selftest-{uuid4().hex}"
         root.mkdir()
         try:
-            for material in MATERIALS.iterdir():
+            for material in self.materials.iterdir():
                 shutil.copyfile(material, root / material.name)
             case = root / "envelope.json"
             case.write_text(json.dumps(dict(self.case, seed=919)), encoding="utf-8")
@@ -315,21 +325,21 @@ class MethodsSkillTest(unittest.TestCase):
     def test_edge_cases_fail_cleanly(self):
         materials = [("config.json", ".json", '{"lr":\n0.01, "seed":[17,"unknown"]}')]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            inventory = extractor.fact_inventory(MATERIALS)
+            inventory = extractor.fact_inventory(self.materials)
         self.assertEqual([(f["name"], f["line_no"]) for f in inventory["facts"]], [("learning_rate", 2)])
         draft = self.draft.replace("1e-3 |", "1e" + "9" * 40 + " |", 1)
         self.assertIn("source_mismatch", {error["code"] for error in self.audit(draft)["errors"]})
         with patch.object(extractor, "is_link", return_value=True):
-            self.assertEqual(extractor.fact_inventory(MATERIALS)["status"], "undetermined")
+            self.assertEqual(extractor.fact_inventory(self.materials)["status"], "undetermined")
         for payload in ('{"a":1,"a":2}', '{"a":NaN}', '{"a":1e999}'):
             with self.subTest(payload=payload), patch.object(Path, "read_text", return_value=payload):
                 with self.assertRaises(ValueError):
-                    load_json(MATERIALS / "case.json")
+                    load_json(self.materials / "case.json")
 
     def test_seed_list_matches_one_record(self):
         materials = [("seeds.json", ".json", '{"seeds":[17,21]}')]
         with patch.object(extractor, "read_sources", return_value=iter(materials)):
-            other = extractor.fact_inventory(MATERIALS)
+            other = extractor.fact_inventory(self.materials)
         inventory = dict(self.inventory, facts=self.inventory["facts"] + other["facts"])
         draft = self.draft.replace("随机种子 17", "随机种子 [17, 21]").replace(
             "## 待作者确认缺口清单",
@@ -342,14 +352,14 @@ class MethodsSkillTest(unittest.TestCase):
     def test_documented_cli(self):
         checks = [
             ("extract_experiment_facts.py", "partial", []),
-            ("verify_methods_draft.py", "passed", ["--case", str(MATERIALS / "case.json"),
+            ("verify_methods_draft.py", "passed", ["--case", str(self.materials / "case.json"),
                                                      "--draft", str(EXAMPLES / "example_draft.md"),
                                                      "--result", str(EXAMPLES / "example_result.json")]),
         ]
         for script, status, args in checks:
             with self.subTest(script=script):
                 proc = subprocess.run([sys.executable, "-X", "utf8", str(SCRIPTS / script),
-                                       "--input-dir", str(MATERIALS), *args],
+                                       "--input-dir", str(self.materials), *args],
                                       capture_output=True, encoding="utf-8", timeout=20, check=True)
                 self.assertEqual(json.loads(proc.stdout)["status"], status)
 

@@ -64,8 +64,13 @@ class NanopubTests(unittest.TestCase):
         self.assertEqual(records, self.sample)
         self.assertEqual(warnings, [])
         self.assertEqual((matches.count("exact"), matches.count("normalized")), (20, 1))
-        demo = self.cli("verify_nanopub.py", "--case", EXAMPLES / "case.json", "--result",
-                        EXAMPLES / "example_result.json", "--source", EXAMPLES / "synthetic_source.json")
+        stage = self.temp / "case_example"
+        stage.mkdir()
+        for name in ("case.json", "example_result.json", "sample_nanopubs_20.json"):
+            shutil.copyfile(EXAMPLES / name, stage / name)
+        shutil.copyfile(EXAMPLES / "sample_nanopubs_20_trig.txt", stage / "sample_nanopubs_20.trig")
+        demo = self.cli("verify_nanopub.py", "--case", stage / "case.json", "--result",
+                        stage / "example_result.json", "--source", EXAMPLES / "synthetic_source.json")
         self.assertEqual(demo["exports_checked"], ["json", "trig"])
         self.assertEqual(demo["nanopubs"], 20)
 
@@ -76,7 +81,7 @@ class NanopubTests(unittest.TestCase):
                           "JSON-LD", "TriG", "Turtle")
         self.assertEqual(report["nanopubs"], 20)
         self.assertEqual(len(read_json(out / "nanopubs.jsonld")["@graph"]), 80)
-        self.assertEqual((out / "nanopubs.trig").read_bytes(), (EXAMPLES / "sample_nanopubs_20.trig").read_bytes())
+        self.assertEqual((out / "nanopubs.trig").read_bytes(), (EXAMPLES / "sample_nanopubs_20_trig.txt").read_bytes())
         report = self.cli("verify_nanopub.py", "--records", out / "nanopubs.json", "--source",
                           EXAMPLES / "synthetic_source.json", "--jsonld", out / "nanopubs.jsonld",
                           "--trig", out / "nanopubs.trig", "--turtle", out / "nanopubs.ttl")
@@ -274,7 +279,7 @@ class NanopubTests(unittest.TestCase):
             check_records([draft], self.sources, building=True)
 
     def test_rdf_syntax_rejects_bad_tokens_and_delimiters(self):
-        trig = (EXAMPLES / "sample_nanopubs_20.trig").read_text(encoding="utf-8")
+        trig = (EXAMPLES / "sample_nanopubs_20_trig.txt").read_text(encoding="utf-8")
         defects = [
             trig.replace("@prefix np:", "@prefix missing:", 1),
             trig.replace(" np:hasAssertion ", " unused:hasAssertion ", 1),

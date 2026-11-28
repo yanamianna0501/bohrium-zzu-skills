@@ -46,7 +46,7 @@
         ],
         "added_sources": [
           {
-            "file": "library.ris",
+            "file": "library_ris.txt",
             "record": 1,
             "input_key": "tile_ris",
             "notes": {},

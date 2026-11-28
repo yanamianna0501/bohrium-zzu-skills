@@ -139,7 +139,7 @@ UnwrappedExtremelyLongIdentifierThatCannotBreak & A cell \\
 
 class BuildTests(unittest.TestCase):
     def test_complete_log_and_anchors(self):
-        report = runner.parse_log((EXAMPLES / "synthetic.log").read_text(encoding="utf-8"), "main.tex")
+        report = runner.parse_log((EXAMPLES / "synthetic_log.txt").read_text(encoding="utf-8"), "main.tex")
         errors = report["errors"]
         self.assertEqual([err["category"] for err in errors],
                          ["missing_package", "missing_font", "cascade", "syntax", "missing_class", "cascade"], errors)

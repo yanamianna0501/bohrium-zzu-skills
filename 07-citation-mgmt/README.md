@@ -14,14 +14,14 @@ Challenge ID `product-arena-03-429cc14d`。入口为 [SKILL.md](SKILL.md)。两�
 
 ```bash
 mkdir -p out
-python -B scripts/ref_parser_converter.py examples/library.bib examples/library.ris --output out/library.json --style bibtex --export out/library.bib
+python -B scripts/ref_parser_converter.py examples/library.bib examples/library_ris.txt --output out/library.json --style bibtex --export out/library.bib
 python -B scripts/sync_and_verify_citations.py sync examples/manuscript.md --library out/library.json --style gbt --audit-only --audit out/before.json
 python -B scripts/sync_and_verify_citations.py sync examples/manuscript.md --library out/library.json --plan examples/edit_plan.json --prune-unused --style gbt --output out/revised.md --bibliography out/references.txt --audit out/audit.json
 python -B scripts/sync_and_verify_citations.py contract examples/case.json examples/example_result.json --output out/contract.json
 python examples/run_selftest.py
 ```
 
-示例从 BibTeX 和 RIS 读取 5 条记录，依据共享 DOI 将中英文导出条目归并为同一记录，保留同名首作者的 2022 年会议论文。修改计划在反射校正句插入引文，删去无关的样架引文。正文、图注、表格和附录最终指向相同的编号，原 `[5]` 变为 `[1]`，原 `[2]` 仍为 `[2]`。结果为 `partial`，来源摘录缺少原图，且会议论文与期刊论文的版本关系待核实。可对照 [合成输入](examples/case.json)、[源码摘录](examples/source_excerpts.md) 与 [示例结果](examples/example_result.json)。
+示例从 BibTeX 和 RIS（为兼容 Skill 打包规范，RIS 记录保存在 `examples/library_ris.txt`）读取 5 条记录，依据共享 DOI 将中英文导出条目归并为同一记录，保留同名首作者的 2022 年会议论文。修改计划在反射校正句插入引文，删去无关的样架引文。正文、图注、表格和附录最终指向相同的编号，原 `[5]` 变为 `[1]`，原 `[2]` 仍为 `[2]`。结果为 `partial`，来源摘录缺少原图，且会议论文与期刊论文的版本关系待核实。可对照 [合成输入](examples/case.json)、[源码摘录](examples/source_excerpts.md) 与 [示例结果](examples/example_result.json)。
 
 ## 输入、输出与映射
 

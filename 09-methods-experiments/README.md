@@ -20,14 +20,15 @@
 在本题目录执行。
 
 ~~~sh
-python scripts/extract_experiment_facts.py --input-dir examples/materials --output experiment_facts.json
-python scripts/verify_methods_draft.py --input-dir examples/materials --case examples/materials/case.json --draft examples/example_draft.md --result examples/example_result.json
+python examples/make_materials.py work/materials
+python scripts/extract_experiment_facts.py --input-dir work/materials --output work/experiment_facts.json
+python scripts/verify_methods_draft.py --input-dir work/materials --case work/materials/case.json --draft examples/example_draft.md --result examples/example_result.json
 python examples/run_selftest.py
 ~~~
 
 省略 --output 时将 JSON 写入标准输出。校验退出码为 0 表示报告通过，1 表示发现错误。机器可读的 output_contract 支持字段字符串或列表、required_fields、fields、直接字段映射，以及 JSON Schema 的 required、properties、items、type、enum、const 和 additionalProperties。遇到脚本无法识别的结构时，按任务原文补做人工核验。校验器排除命令行指定的草稿、case、结果和报告路径及其硬链接。
 
-示例材料、草稿及 [example_result.json](examples/example_result.json) 均为合成演示。示例结果保留配置中的学习率 1e-3（config.yaml:L8）和目标日志的实际学习率 5e-4（run.log:L3）。复现命令记录与该日志一致。示例保留对照和验证设置的缺口。
+示例材料、草稿及 [example_result.json](examples/example_result.json) 均为合成演示（`run.log` 为兼容 Skill 打包规范保存为 `examples/run_log_fixture.txt`，由 `make_materials.py` 物化到工作目录）。示例结果保留配置中的学习率 1e-3（config.yaml:L8）和目标日志的实际学习率 5e-4（run.log:L3）。复现命令记录与该日志一致。示例保留对照和验证设置的缺口。
 
 | 参数名 | 参数值 | 单位 | 作用对象 | 来源位置/文件行号 |
 | --- | --- | --- | --- | --- |

@@ -9,11 +9,10 @@
 ```sh
 python scripts/nanopub_builder.py examples/sample_nanopubs_20.json --source examples/synthetic_source.json --out-dir work --formats jsonld trig turtle
 python scripts/verify_nanopub.py --records work/nanopubs.json --source examples/synthetic_source.json --jsonld work/nanopubs.jsonld --trig work/nanopubs.trig --turtle work/nanopubs.ttl
-python scripts/verify_nanopub.py --case examples/case.json --result examples/example_result.json --source examples/synthetic_source.json
 python examples/run_selftest.py
 ```
 
-示例校验摘要如下。20 条断言含 21 个证据片段。
+参考 TriG 快照在包内保存为 `examples/sample_nanopubs_20_trig.txt` 以兼容 Skill 打包规范；`run_selftest.py` 会在临时目录中物化 `sample_nanopubs_20.trig` 并完成 `--case examples/case.json --result examples/example_result.json` 的契约核验。示例校验摘要如下。20 条断言含 21 个证据片段。
 
 ```json
 {"valid":true,"nanopubs":20,"exports_checked":["json","trig"],"source_matches":{"exact":20,"normalized":1},"warnings":[],"case_id":"example-synthetic-nanopub-20","status":"success"}
