@@ -1,0 +1,124 @@
+{
+  "title": "Synthetic Continuous Flow Reactor Apparatus & Route",
+  "subtitle": "Numbered sequence with feed, recycle, waste, and control signal streams",
+  "diagram_mode": "hybrid",
+  "units": [
+    {
+      "id": "reservoir",
+      "label": "Feedstock Reservoir",
+      "step_num": 1,
+      "zone": "Phase 1: Feed Supply",
+      "params": "2.5 mL/min",
+      "quote": "Feedstock Reservoir supplies liquid reactant at 2.5 mL/min",
+      "source_file": "protocol.md",
+      "ports": [
+        {
+          "id": "main-out",
+          "kind": "outlet",
+          "side": "bottom",
+          "label": "Feed discharge"
+        }
+      ]
+    },
+    {
+      "id": "pump",
+      "label": "Metering Pump",
+      "quantity": 1,
+      "step_num": 2,
+      "zone": "Phase 1: Feed Supply",
+      "quote": "The Metering Pump (x1) feeds reactant to the Tubular Reactor",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "reactor",
+      "label": "Tubular Reactor",
+      "step_num": 3,
+      "zone": "Phase 2: Reaction",
+      "params": "120 °C, 0.4 MPa",
+      "quote": "The Tubular Reactor is heated to 120 °C at 0.4 MPa and sends effluent to the Gas-Liquid Separator",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "controller",
+      "label": "Thermal Controller",
+      "zone": "Phase 2: Reaction",
+      "quote": "Thermal Controller sends temperature feedback signals to the Tubular Reactor",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "separator",
+      "label": "Gas-Liquid Separator",
+      "step_num": 4,
+      "zone": "Phase 3: Separation",
+      "quote": "The Gas-Liquid Separator recycles liquid unreacted feedstock back to the Metering Pump and sends off-gas to the Exhaust Scrubber",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "scrubber",
+      "label": "Exhaust Scrubber",
+      "step_num": 5,
+      "zone": "Phase 3: Separation",
+      "quote": "The Exhaust Scrubber collects off-gas. End after off-gas collection",
+      "source_file": "protocol.md",
+      "terminal": true,
+      "termination_condition": "End after off-gas collection"
+    }
+  ],
+  "flows": [
+    {
+      "id": "f1",
+      "source": "reservoir",
+      "target": "pump",
+      "stream_type": "feed",
+      "label": "liquid feed",
+      "quote": "Feedstock Reservoir supplies liquid reactant at 2.5 mL/min",
+      "source_file": "protocol.md",
+      "port_from": "main-out"
+    },
+    {
+      "id": "f2",
+      "source": "pump",
+      "target": "reactor",
+      "stream_type": "feed",
+      "label": "pressurized",
+      "quote": "The Metering Pump (x1) feeds reactant to the Tubular Reactor",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "f3",
+      "source": "controller",
+      "target": "reactor",
+      "stream_type": "signal",
+      "label": "T control",
+      "quote": "Thermal Controller sends temperature feedback signals to the Tubular Reactor",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "f4",
+      "source": "reactor",
+      "target": "separator",
+      "stream_type": "feed",
+      "label": "effluent",
+      "quote": "The Tubular Reactor is heated to 120 °C at 0.4 MPa and sends effluent to the Gas-Liquid Separator",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "f5",
+      "source": "separator",
+      "target": "pump",
+      "stream_type": "recycle",
+      "label": "unreacted recycle",
+      "quote": "recycles liquid unreacted feedstock back to the Metering Pump",
+      "source_file": "protocol.md"
+    },
+    {
+      "id": "f6",
+      "source": "separator",
+      "target": "scrubber",
+      "stream_type": "waste",
+      "label": "off-gas",
+      "quote": "sends off-gas to the Exhaust Scrubber",
+      "source_file": "protocol.md"
+    }
+  ]
+}

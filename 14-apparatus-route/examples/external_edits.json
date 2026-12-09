@@ -1,0 +1,220 @@
+{
+  "preserve_ids": [
+    "vendor-annotations",
+    "vendor-definitions",
+    "bench-collector",
+    "vendor-key-arrow"
+  ],
+  "layers": {
+    "units": "vendor-equipment",
+    "flows": "vendor-pipes",
+    "legend": "vendor-legend"
+  },
+  "unit_manifest": [
+    {
+      "id": "feed",
+      "label": "Sample Feed",
+      "step_num": 1,
+      "x": 50,
+      "y": 109,
+      "width": 188,
+      "height": 62,
+      "params": "3 mL/min",
+      "ports": [
+        {
+          "id": "delivery",
+          "kind": "outlet",
+          "direction": "out",
+          "side": "right",
+          "x": 238,
+          "y": 140,
+          "label": "Delivery",
+          "label_id": "bench-feed-nozzle-caption"
+        }
+      ],
+      "quote": "The Sample Feed delivers at 3 mL/min before adjustment to 4 mL/min.",
+      "source_file": "external_protocol.md"
+    },
+    {
+      "id": "legacy",
+      "label": "Legacy Gauge",
+      "step_num": 2,
+      "x": 365,
+      "y": 109,
+      "width": 184,
+      "height": 62,
+      "ports": [
+        {
+          "id": "receive",
+          "kind": "inlet",
+          "direction": "in",
+          "side": "left",
+          "x": 365,
+          "y": 140
+        },
+        {
+          "id": "send",
+          "kind": "outlet",
+          "direction": "out",
+          "side": "right",
+          "x": 549,
+          "y": 140
+        }
+      ],
+      "quote": "a Legacy Gauge was present in the original sketch",
+      "source_file": "external_protocol.md"
+    },
+    {
+      "id": "collector",
+      "label": "Collector",
+      "step_num": 3,
+      "x": 680,
+      "y": 109,
+      "width": 188,
+      "height": 62,
+      "terminal": true,
+      "termination_condition": "End after collection",
+      "ports": [
+        {
+          "id": "collection",
+          "kind": "inlet",
+          "direction": "in",
+          "side": "left",
+          "x": 680,
+          "y": 140
+        }
+      ],
+      "quote": "The Inline Gauge passes sample to the Collector. End after collection.",
+      "source_file": "external_protocol.md"
+    }
+  ],
+  "flow_manifest": [
+    {
+      "id": "transfer",
+      "source": "feed",
+      "target": "legacy",
+      "port_from": "delivery",
+      "port_to": "receive",
+      "label": "Transfer",
+      "quote": "The feed passes from the Sample Feed to the replacement Inline Gauge.",
+      "source_file": "external_protocol.md",
+      "stream_type": "step"
+    },
+    {
+      "id": "receive",
+      "source": "legacy",
+      "target": "collector",
+      "port_from": "send",
+      "port_to": "collection",
+      "label": "To collection",
+      "quote": "The Inline Gauge passes sample to the Collector.",
+      "source_file": "external_protocol.md",
+      "stream_type": "step"
+    }
+  ],
+  "operations": [
+    {
+      "op": "update_params",
+      "unit_id": "feed",
+      "params": "4 mL/min"
+    },
+    {
+      "op": "relabel_port",
+      "unit_id": "feed",
+      "port_id": "delivery",
+      "label": "Sample outlet"
+    },
+    {
+      "op": "add_step",
+      "unit": {
+        "id": "gauge",
+        "label": "Inline Gauge",
+        "step_num": 2,
+        "x": 365,
+        "y": 109,
+        "width": 184,
+        "height": 62,
+        "source_file": "external_protocol.md",
+        "quote": "The feed passes from the Sample Feed to the replacement Inline Gauge.",
+        "ports": [
+          {
+            "id": "receive",
+            "kind": "inlet",
+            "side": "left"
+          },
+          {
+            "id": "send",
+            "kind": "outlet",
+            "side": "right"
+          },
+          {
+            "id": "telemetry",
+            "kind": "signal",
+            "direction": "out",
+            "side": "bottom"
+          }
+        ]
+      }
+    },
+    {
+      "op": "relink_flow",
+      "flow_id": "transfer",
+      "changes": {
+        "target": "gauge",
+        "port_to": "receive"
+      }
+    },
+    {
+      "op": "relink_flow",
+      "flow_id": "receive",
+      "changes": {
+        "source": "gauge",
+        "port_from": "send"
+      }
+    },
+    {
+      "op": "relabel_flow",
+      "flow_id": "transfer",
+      "label": "Sample transfer"
+    },
+    {
+      "op": "remove_step",
+      "unit_id": "legacy"
+    },
+    {
+      "op": "add_unit",
+      "unit": {
+        "id": "display",
+        "label": "Display",
+        "x": 365,
+        "y": 245,
+        "width": 184,
+        "height": 62,
+        "source_file": "external_protocol.md",
+        "quote": "The Inline Gauge sends a signal to the Display.",
+        "ports": [
+          {
+            "id": "display-in",
+            "kind": "signal",
+            "direction": "in",
+            "side": "top"
+          }
+        ]
+      }
+    },
+    {
+      "op": "add_flow",
+      "flow": {
+        "id": "signal",
+        "source": "gauge",
+        "target": "display",
+        "stream_type": "signal",
+        "port_from": "telemetry",
+        "port_to": "display-in",
+        "label": "signal",
+        "source_file": "external_protocol.md",
+        "quote": "The Inline Gauge sends a signal to the Display."
+      }
+    }
+  ]
+}

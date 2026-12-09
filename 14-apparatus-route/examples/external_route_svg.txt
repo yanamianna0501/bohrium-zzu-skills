@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:vendor="urn:example:route-editor" width="1000" height="420" viewBox="0 0 1000 420">
+  <defs id="vendor-definitions">
+    <linearGradient id="banner-fill"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#f0fdf4"/></linearGradient>
+    <marker id="stream-step" markerWidth="7" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#0f172a"/></marker>
+  </defs>
+  <rect id="paper" width="1000" height="420" fill="#fff"/>
+  <g id="vendor-annotations" vendor:locked="true">
+    <!-- The editor should preserve this layer and its namespace. -->
+    <rect id="banner" x="20" y="16" width="960" height="39" rx="6" fill="url(#banner-fill)"/>
+    <text id="external-title" x="36" y="41" font-family="Arial" font-size="17">Independent bench route</text>
+    <g id="scale-note"><path id="scale-rule" d="M50 340 H130" stroke="#475569"/><text id="scale-caption" x="50" y="360" font-family="Arial" font-size="12">Bench reference</text></g>
+  </g>
+  <g id="vendor-pipes">
+    <g id="pipe-east" data-flow-id="transfer" data-source="feed" data-target="legacy" data-stream="step" data-port-from="delivery" data-port-to="receive" data-source-file="external_protocol.md" data-quote="The feed passes from the Sample Feed to the replacement Inline Gauge.">
+      <line id="pipe-east-shaft" data-role="line" x1="238" y1="140" x2="365" y2="140" stroke="#0f172a" stroke-width="2" marker-end="url(#stream-step)"/>
+      <text id="pipe-east-caption" data-role="label" x="302" y="132" text-anchor="middle" font-family="Arial" font-size="11">Transfer</text>
+    </g>
+    <g id="pipe-west" data-flow-id="receive" data-source="legacy" data-target="collector" data-stream="step" data-port-from="send" data-port-to="collection" data-source-file="external_protocol.md" data-quote="The Inline Gauge passes sample to the Collector.">
+      <line id="pipe-west-shaft" data-role="line" x1="549" y1="140" x2="680" y2="140" stroke="#0f172a" stroke-width="2" marker-end="url(#stream-step)"/>
+      <text id="pipe-west-caption" data-role="label" x="614" y="132" text-anchor="middle" font-family="Arial" font-size="11">To collection</text>
+    </g>
+  </g>
+  <g id="vendor-equipment">
+    <g id="bench-feed" data-unit-id="feed" data-step-num="1" data-source-file="external_protocol.md" data-quote="The Sample Feed delivers at 3 mL/min before adjustment to 4 mL/min.">
+      <rect id="bench-feed-body" data-role="body" x="50" y="109" width="188" height="62" rx="6" fill="#fff" stroke="#1e3a8a"/>
+      <text id="bench-feed-label" data-role="label" x="144" y="135" text-anchor="middle" font-family="Arial" font-size="12">[1] Sample Feed</text>
+      <text id="bench-feed-value" data-role="params" x="144" y="155" text-anchor="middle" font-family="Arial" font-size="10.5">3 mL/min</text>
+      <rect id="bench-feed-nozzle" data-port-id="delivery" data-port-kind="outlet" data-port-direction="out" data-port-side="right" data-port-x="238" data-port-y="140" data-port-label="Delivery" x="234" y="136" width="8" height="8" fill="#fff" stroke="#1d4ed8"><title>Delivery</title></rect>
+      <text id="bench-feed-nozzle-caption" x="249" y="163" font-family="Arial" font-size="10">Delivery</text>
+    </g>
+    <g id="retired-gauge" data-unit-id="legacy" data-step-num="2" data-source-file="external_protocol.md" data-quote="a Legacy Gauge was present in the original sketch">
+      <rect id="retired-body" data-role="body" x="365" y="109" width="184" height="62" rx="6" fill="#fff" stroke="#1e3a8a"/>
+      <text id="retired-label" data-role="label" x="457" y="135" text-anchor="middle" font-family="Arial" font-size="12">[2] Legacy Gauge</text>
+      <circle id="retired-in" data-port-id="receive" data-port-kind="inlet" data-port-direction="in" data-port-side="left" data-port-x="365" data-port-y="140" cx="365" cy="140" r="4" fill="#fff" stroke="#1d4ed8"/>
+      <rect id="retired-out" data-port-id="send" data-port-kind="outlet" data-port-direction="out" data-port-side="right" data-port-x="549" data-port-y="140" x="545" y="136" width="8" height="8" fill="#fff" stroke="#1d4ed8"/>
+    </g>
+    <g id="bench-collector" data-unit-id="collector" data-step-num="3" data-terminal="true" data-termination-condition="End after collection" data-source-file="external_protocol.md" data-quote="The Inline Gauge passes sample to the Collector. End after collection.">
+      <rect id="collector-outline" data-role="body" x="680" y="109" width="188" height="62" rx="6" fill="#fff" stroke="#1e3a8a" stroke-width="3"/>
+      <text id="collector-caption" data-role="label" x="774" y="135" text-anchor="middle" font-family="Arial" font-size="12">[3] Collector</text>
+      <text id="collector-end" data-role="termination" x="774" y="155" text-anchor="middle" font-family="Arial" font-size="10">End after collection</text>
+      <circle id="collector-mouth" data-port-id="collection" data-port-kind="inlet" data-port-direction="in" data-port-side="left" data-port-x="680" data-port-y="140" cx="680" cy="140" r="4" fill="#fff" stroke="#1d4ed8"/>
+    </g>
+  </g>
+  <g id="vendor-legend">
+    <rect id="vendor-key" x="710" y="260" width="185" height="75" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <line id="vendor-key-arrow" data-legend-stream="step" x1="720" y1="299" x2="742" y2="299" stroke="#0f172a" stroke-width="2" marker-end="url(#stream-step)"/>
+    <text id="vendor-key-caption" x="751" y="303" font-family="Arial" font-size="11">Sequential Step</text>
+  </g>
+</svg>

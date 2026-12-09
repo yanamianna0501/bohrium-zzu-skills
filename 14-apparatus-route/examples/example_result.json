@@ -1,0 +1,82 @@
+{
+  "example_excerpt": true,
+  "case_id": "synthetic-route-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "unit_manifest",
+      "flow_manifest",
+      "run_status"
+    ],
+    "required_files": [
+      "apparatus_route.svg"
+    ]
+  },
+  "editable_sources": [
+    "apparatus_route.svg"
+  ],
+  "exports": {
+    "svg": "apparatus_route.svg",
+    "png": "apparatus_route.png",
+    "pdf": "apparatus_route.pdf"
+  },
+  "main_sequence": [
+    "reservoir",
+    "pump",
+    "reactor",
+    "separator",
+    "scrubber"
+  ],
+  "unit_manifest": [
+    {
+      "id": "reservoir",
+      "label": "Feedstock Reservoir",
+      "step_num": 1,
+      "zone": "Phase 1: Feed Supply",
+      "params": "2.5 mL/min",
+      "quote": "Feedstock Reservoir supplies liquid reactant at 2.5 mL/min",
+      "source_file": "protocol.md",
+      "ports": [
+        {
+          "id": "main-out",
+          "kind": "outlet",
+          "side": "bottom",
+          "label": "Feed discharge",
+          "direction": "out",
+          "x": 169.0,
+          "y": 190.0
+        }
+      ],
+      "x": 68.0,
+      "y": 128.0,
+      "width": 202.0,
+      "height": 62.0
+    }
+  ],
+  "flow_manifest": [
+    {
+      "id": "f1",
+      "source": "reservoir",
+      "target": "pump",
+      "stream_type": "feed",
+      "label": "liquid feed",
+      "quote": "Feedstock Reservoir supplies liquid reactant at 2.5 mL/min",
+      "source_file": "protocol.md",
+      "port_from": "main-out",
+      "port_to": "inlet-in-top"
+    }
+  ],
+  "uncertainties": [],
+  "run_status": {
+    "status": "success",
+    "reasons": []
+  },
+  "export_checks": {
+    "svg_pdf_parity": "passed",
+    "pdf_png_parity": "passed",
+    "freshness": "passed"
+  }
+}
