@@ -1,0 +1,36 @@
+{
+  "case_id": "synthetic-schematic-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "provenance_records",
+      "run_status"
+    ],
+    "required_files": [
+      "diagram.svg"
+    ]
+  },
+  "editable_sources": ["diagram.svg"],
+  "exports": {
+    "svg": "diagram.svg",
+    "png": "diagram.png",
+    "pdf": "diagram.pdf"
+  },
+  "provenance_records": [
+    {
+      "kind": "node",
+      "id": "hydrogel",
+      "label": "PVA-PAAm Hydrogel Patch",
+      "source_file": "source_material.md",
+      "quote": "sensing unit consists of a PVA-PAAm Hydrogel Patch"
+    }
+  ],
+  "run_status": {
+    "status": "success",
+    "reasons": ["Illustrative success status for a verified editable source and previews."],
+    "handover": null
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "operations": [
+    {
+      "op": "update_text",
+      "target_id": "label-hydrogel-l0",
+      "new_text": "PVA-PAAm Hydrogel",
+      "source_ref": "source_material.md",
+      "quote": "PVA-PAAm Hydrogel Patch"
+    },
+    {
+      "op": "update_attr",
+      "target_id": "rect-afe",
+      "attrs": {
+        "stroke-width": "2.5"
+      }
+    }
+  ],
+  "provenance_records": [
+    {
+      "kind": "node",
+      "id": "hydrogel",
+      "label": "PVA-PAAm Hydrogel",
+      "source_ref": "source_material.md",
+      "quote": "PVA-PAAm Hydrogel Patch"
+    }
+  ]
+}

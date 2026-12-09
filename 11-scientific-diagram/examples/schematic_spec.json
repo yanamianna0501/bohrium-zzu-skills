@@ -1,0 +1,82 @@
+{
+  "title": "Wearable Hydrogel Strain Sensing Loop (Synthetic Example)",
+  "subtitle": "Source-bound schematic with explicit inhibition and sequential flow",
+  "containers": [
+    {
+      "id": "wearable-patch",
+      "label": "Wearable Substrate",
+      "children": ["hydrogel", "limiter"],
+      "source_ref": "source_material.md",
+      "quote": "PVA-PAAm Hydrogel Patch placed inside the Wearable Substrate container."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "hydrogel",
+      "label": "PVA-PAAm Hydrogel Patch",
+      "category": "Sensing Unit",
+      "source_ref": "source_material.md",
+      "quote": "sensing unit consists of a PVA-PAAm Hydrogel Patch"
+    },
+    {
+      "id": "afe",
+      "label": "Analog Front-End",
+      "category": "Signal Processing",
+      "source_ref": "source_material.md",
+      "quote": "sent to the Analog Front-End"
+    },
+    {
+      "id": "mcu",
+      "label": "Microcontroller Classifier",
+      "category": "Signal Processing",
+      "source_ref": "source_material.md",
+      "quote": "feeds the Microcontroller Classifier sequentially"
+    },
+    {
+      "id": "limiter",
+      "label": "Over-Voltage Limiter",
+      "category": "Protection",
+      "source_ref": "source_material.md",
+      "quote": "Over-Voltage Limiter inhibits excessive feedback current"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "hydrogel",
+      "target": "afe",
+      "relation": "causal",
+      "label": "240 ms response",
+      "source_ref": "source_material.md",
+      "quote": "resistance change (240 ms response) sent to the Analog Front-End"
+    },
+    {
+      "id": "e2",
+      "source": "afe",
+      "target": "mcu",
+      "relation": "sequential",
+      "label": "amplified signal",
+      "source_ref": "source_material.md",
+      "quote": "Analog Front-End amplifies the signal and feeds the Microcontroller Classifier sequentially"
+    },
+    {
+      "id": "e3",
+      "source": "limiter",
+      "target": "hydrogel",
+      "relation": "inhibition",
+      "label": "excess current",
+      "source_ref": "source_material.md",
+      "quote": "Over-Voltage Limiter inhibits excessive feedback current to protect the Hydrogel Patch"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "strain",
+      "text": "Strain threshold: 15 % elongation",
+      "x": 40,
+      "y": 395,
+      "source_ref": "source_material.md",
+      "quote": "Mechanical strain at 15 % elongation induces"
+    }
+  ]
+}
