@@ -1,0 +1,74 @@
+{
+  "audience": "Environmental engineering graduate seminar",
+  "language": "zh-CN",
+  "footer": "Synthetic teaching study",
+  "sources": ["paper_materials.md"],
+  "uncertainties": ["The measurements are fictional teaching data.", "One run per enclosure limits inference."],
+  "result": {
+    "delivery": {
+      "editable": {"file": "deck.pptx", "format": "pptx"},
+      "previews": {"pdf": "deck.pdf", "png_directory": "previews"}
+    }
+  },
+  "role_layouts": {"cover": [0, 0], "comparison": [0, 3], "backup": [1, 0]},
+  "slides": [
+    {
+      "role": "cover", "title": "Enclosure temperature under a fixed lamp",
+      "body": ["Teaching study · 通风与温度"], "duration_seconds": 25,
+      "notes": "Open with the ventilation question. Establish the fixed-lamp conditions and explain the teaching context.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Research question"},
+                    "quote": "Does venting reduce enclosure temperature under a fixed lamp?"}]
+    },
+    {
+      "role": "outline", "title": "From setup to interpretation", "duration_seconds": 30,
+      "body": ["Compare two enclosures", "Read the minute-20 contrast", "Discuss replication and scope"],
+      "notes": "Preview the experimental comparison before interpreting the observed difference.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Research question"}}]
+    },
+    {
+      "role": "method", "title": "A shared lamp isolates the planned contrast", "duration_seconds": 55,
+      "source_slide": 1,
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Methods"},
+                    "quote": "Both enclosures were exposed to the same lamp for 20 minutes."}]
+    },
+    {
+      "role": "results", "title": "A four-degree gap at minute 20", "duration_seconds": 55,
+      "tables": [{"rows": [["Enclosure", "Temperature"], ["Sealed", "34 °C"], ["Vented", "30 °C"]]}],
+      "notes": "Read the time point once, then compare the sealed and vented readings across the table.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Results"},
+                    "quote": "The observed between-enclosure difference was 4 °C at minute 20."}]
+    },
+    {
+      "role": "figure", "title": "The bars show the two recorded values", "duration_seconds": 55,
+      "source_slide": 2,
+      "figures": [{"id": "Figure 1", "source_shape_id": 3, "source_file": "paper_materials.md",
+                   "locator": {"section": "Figures"}, "caption": "Recorded temperatures at minute 20"}],
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Figures"}, "figure_id": "Figure 1"}]
+    },
+    {
+      "role": "comparison", "title": "Interpret the contrast within this setup", "duration_seconds": 55,
+      "columns": [
+        [{"text": "Controlled exposure", "bold": true}, "Same lamp duration", "Same endpoint"],
+        [{"text": "Observed outcome", "bold": true}, "Different temperatures", "4 °C contrast at minute 20"]
+      ],
+      "notes": "Distinguish the controlled exposure from the observed outcome. Avoid extending the claim to other rooms.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Results"},
+                    "quote": "At minute 20, the sealed enclosure measured 34 °C and the vented enclosure measured 30 °C."}]
+    },
+    {
+      "role": "conclusion", "title": "The vented enclosure was cooler", "duration_seconds": 40,
+      "body": ["Observed contrast: 4 °C at minute 20", "Replicate before generalizing"],
+      "notes": "State the local result. Close by distinguishing the observed endpoint from a wider inference.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Results"}},
+                   {"source_file": "paper_materials.md", "locator": {"section": "Limitations"},
+                    "quote": "Only one run was conducted per enclosure."}]
+    },
+    {
+      "role": "backup", "title": "Replication is the next design question",
+      "body": ["Repeat runs across independent enclosures", "Compare results across runs"],
+      "notes": "Use this slide for questions about inference and separate the proposed work from the recorded experiment.",
+      "evidence": [{"source_file": "paper_materials.md", "locator": {"section": "Limitations"},
+                    "quote": "The design does not establish replication or generalizability."}]
+    }
+  ]
+}

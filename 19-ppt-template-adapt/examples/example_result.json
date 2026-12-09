@@ -1,0 +1,30 @@
+{
+  "_example": "Illustrative excerpt. Full local artifacts are produced by run_selftest.py in a temporary directory.",
+  "case_id": "synthetic-template-adapt-001",
+  "run_status": "partial",
+  "delivery": {
+    "editable": {"file": "deck.pptx", "format": "pptx"},
+    "previews": {"pdf": null, "png_directory": null}
+  },
+  "uncertainties": ["Preview rendering and independent audit are pending."],
+  "adaptation": {
+    "status": "partial",
+    "deck": "deck.pptx",
+    "render": {"status": "not_run", "pngs": []},
+    "slides": [
+      {
+        "number": 1,
+        "role": "cover",
+        "title": "Enclosure temperature under a fixed lamp",
+        "layout": [0, 0],
+        "evidence": [
+          {
+            "source_file": "paper_materials.md",
+            "locator": {"section": "Research question"},
+            "quote": "Does venting reduce enclosure temperature under a fixed lamp?"
+          }
+        ]
+      }
+    ]
+  }
+}
