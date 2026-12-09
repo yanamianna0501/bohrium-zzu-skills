@@ -1,0 +1,116 @@
+{
+  "title": "Microchannel TiO2 Reactor for Photocatalytic CO2 Reduction (Synthetic)",
+  "subtitle": "Problem -> Method -> Results -> Conclusion",
+  "conditions_summary": "365 nm LED, 25 °C, 1 atm; <= 12 h stability tested",
+  "conditions_and_limits": [
+    "Evaluated under 365 nm LED irradiation at 25 °C and 1 atm.",
+    "Durability beyond 12 h remains untested."
+  ],
+  "panels": [
+    {
+      "stage": "problem",
+      "heading": "1. Problem",
+      "points": [
+        {
+          "text": "Bulk slurry limits light depth",
+          "quote": "Bulk slurry reactors suffer from severe light attenuation",
+          "source_file": "paper_summary.md"
+        },
+        {
+          "text": "High mass-transfer resistance",
+          "quote": "light attenuation and mass-transfer resistance",
+          "source_file": "paper_summary.md"
+        }
+      ]
+    },
+    {
+      "stage": "method",
+      "heading": "2. Method",
+      "points": [
+        {
+          "text": "3D-printed TiO2 microchannel",
+          "quote": "3D-printed TiO2-coated microchannel reactor",
+          "source_file": "paper_summary.md"
+        },
+        {
+          "text": "365 nm LED irradiation",
+          "quote": "under 365 nm LED irradiation",
+          "source_file": "paper_summary.md"
+        }
+      ],
+      "entities": [
+        {
+          "id": "microchannel",
+          "text": "Coated microchannel",
+          "source_file": "paper_summary.md",
+          "quote": "TiO2-coated microchannel reactor"
+        },
+        {
+          "id": "photons",
+          "text": "Photon utilization",
+          "source_file": "paper_summary.md",
+          "quote": "increases photon utilization"
+        }
+      ]
+    },
+    {
+      "stage": "results",
+      "heading": "3. Key Results",
+      "points": [
+        {
+          "text": "2.96x CO yield gain at 25 °C",
+          "quote": "enhances CO yield by 2.96-fold",
+          "source_file": "paper_summary.md"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Microchannel",
+          "value": 142,
+          "unit": " umol/g/h",
+          "quote": "CO evolution rate reaches 142 umol/g/h",
+          "source_file": "paper_summary.md"
+        },
+        {
+          "label": "Bulk Slurry",
+          "value": 48,
+          "unit": " umol/g/h",
+          "quote": "versus 48 umol/g/h in the bulk slurry control",
+          "source_file": "paper_summary.md"
+        }
+      ]
+    },
+    {
+      "stage": "conclusion",
+      "heading": "4. Conclusion",
+      "points": [
+        {
+          "text": "Immobilized channels boost CO",
+          "quote": "Microchannel immobilization enhances CO yield",
+          "source_file": "paper_summary.md"
+        },
+        {
+          "text": "Stability >12 h untested",
+          "quote": "durability beyond 12 h remains untested",
+          "source_file": "paper_summary.md"
+        }
+      ]
+    }
+  ],
+  "conditions_evidence": {
+    "source_file": "paper_summary.md",
+    "quote": "at 25 °C and 1 atm",
+    "condition_quote": "365 nm LED irradiation"
+  },
+  "relations": [
+    {
+      "id": "utilization",
+      "kind": "causal",
+      "from": "microchannel",
+      "to": "photons",
+      "label": "Increases photon utilization",
+      "source_file": "paper_summary.md",
+      "quote": "microchannel reactor increases photon utilization under 365 nm LED irradiation"
+    }
+  ]
+}

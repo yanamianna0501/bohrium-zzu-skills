@@ -1,0 +1,23 @@
+{
+  "example_note": "Synthetic result excerpt. Runtime result.json also contains the original contract, complete provenance and export checks.",
+  "case_id": "synthetic-ga-001",
+  "editable_sources": ["graphical_abstract.svg"],
+  "exports": {
+    "svg": "graphical_abstract.svg",
+    "png": "graphical_abstract.png",
+    "pdf": "graphical_abstract.pdf"
+  },
+  "provenance_records": [
+    {
+      "element_id": "metric-results-0",
+      "stage": "results",
+      "label": "Microchannel",
+      "value": 142,
+      "unit": "umol/g/h",
+      "source_file": "paper_summary.md",
+      "quote": "CO evolution rate reaches 142 umol/g/h"
+    }
+  ],
+  "conditions_and_limits": ["Durability beyond 12 h remains untested."],
+  "run_status": {"status": "success", "reasons": ["SVG and verified previews generated"], "handover": null}
+}
