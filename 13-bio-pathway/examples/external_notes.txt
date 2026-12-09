@@ -1,0 +1,11 @@
+Plasma membrane receptor Sensor-A.
+Cytoplasmic protein Relay-B (fold change = 1.2).
+Cytoplasmic protein Spare-C.
+Nuclear gene Anchor-D.
+Sensor-A activates Relay-B.
+Relay-B activates Spare-C.
+
+Source revision for the local edit:
+Nuclear protein Relay-B (fold change = 2.4).
+Sensor-A inhibits Relay-B.
+Cytoplasmic protein New-E.

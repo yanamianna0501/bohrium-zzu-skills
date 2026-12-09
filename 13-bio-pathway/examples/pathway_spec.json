@@ -1,0 +1,113 @@
+{
+  "title": "Synthetic Cytokine-X Signaling Pathway",
+  "subtitle": "Compartment-layered mechanism with activation, T-bar inhibition, and uncertain branch",
+  "entities": [
+    {
+      "id": "cytokine_x",
+      "label": "Cytokine-X",
+      "kind": "ligand",
+      "compartment": "extracellular",
+      "fold_change": 2.4,
+      "quote": "Extracellular ligand Cytokine-X (fold_change = 2.4)",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "receptor_r",
+      "label": "Receptor-R",
+      "kind": "receptor",
+      "compartment": "plasma_membrane",
+      "quote": "transmembrane receptor Receptor-R located at the plasma membrane",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "kinase_k1",
+      "label": "Kinase-K1",
+      "kind": "protein",
+      "compartment": "cytoplasm",
+      "fold_change": 1.8,
+      "quote": "cytoplasmic protein Kinase-K1 (fold_change = 1.8)",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "inhibitor_z",
+      "label": "Inhibitor-Z",
+      "kind": "protein",
+      "compartment": "cytoplasm",
+      "fold_change": 0.45,
+      "quote": "Cytoplasmic protein Inhibitor-Z (fold_change = 0.45)",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "factor_tf",
+      "label": "Factor-TF",
+      "kind": "protein",
+      "compartment": "nucleus",
+      "quote": "nuclear translocation of protein Factor-TF into the nucleus",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "gene_t1",
+      "label": "Gene-T1",
+      "kind": "gene",
+      "compartment": "nucleus",
+      "quote": "nuclear gene Gene-T1",
+      "source_file": "pathway_notes.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "p1",
+      "source": "cytokine_x",
+      "target": "receptor_r",
+      "relation": "binding",
+      "label": "binds",
+      "quote": "Cytokine-X (fold_change = 2.4) binds transmembrane receptor Receptor-R",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "p2",
+      "source": "receptor_r",
+      "target": "kinase_k1",
+      "relation": "modification",
+      "modification": "+P",
+      "quote": "Receptor-R activates cytoplasmic protein Kinase-K1 (fold_change = 1.8) via phosphorylation (+P)",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "p3",
+      "source": "inhibitor_z",
+      "target": "kinase_k1",
+      "relation": "inhibition",
+      "label": "inhibits",
+      "quote": "Inhibitor-Z (fold_change = 0.45) directly inhibits Kinase-K1 activity",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "p4",
+      "source": "kinase_k1",
+      "target": "factor_tf",
+      "relation": "translocation",
+      "label": "nuclear import",
+      "quote": "Activated Kinase-K1 drives nuclear translocation of protein Factor-TF",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "p5",
+      "source": "factor_tf",
+      "target": "gene_t1",
+      "relation": "transcription",
+      "label": "transcribes",
+      "quote": "Nuclear protein Factor-TF induces transcription of nuclear gene Gene-T1",
+      "source_file": "pathway_notes.md"
+    },
+    {
+      "id": "p6",
+      "source": "inhibitor_z",
+      "target": "factor_tf",
+      "relation": "unknown",
+      "label": "? unclear",
+      "quote": "Whether Inhibitor-Z also interacts with Factor-TF remains unclear",
+      "source_file": "pathway_notes.md"
+    }
+  ]
+}

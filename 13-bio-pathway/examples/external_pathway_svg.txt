@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:dc="http://purl.org/dc/elements/1.1/" width="840" height="485" viewBox="0 0 840 485">
+  <metadata id="lab-meta"><dc:creator>Independent vector fixture</dc:creator></metadata>
+  <defs id="local-symbols">
+    <marker id="bio-activate" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3.5 L0,7 Z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <g id="sheet" inkscape:groupmode="layer" inkscape:label="Sheet">
+    <!-- A source annotation that should survive an edit cycle. -->
+    <rect id="page-paper" width="840" height="485" fill="#ffffff"/>
+    <text id="sheet-title" x="35" y="32" font-size="17">Synthetic external pathway</text>
+    <path id="decoration" d="M35 45 H805" fill="none" stroke="#64748b"/>
+  </g>
+  <g id="regions" data-pathway-layer="compartments" transform="translate(20 50)">
+    <g id="surface-band" data-compartment="plasma_membrane">
+      <rect id="surface-box" x="10" y="10" width="560" height="105" fill="#fef3c7"/>
+      <text id="surface-caption" x="22" y="31" font-size="11">Plasma membrane</text>
+    </g>
+    <g id="cytosol-band" data-compartment="cytoplasm">
+      <rect id="cytosol-box" x="10" y="132" width="560" height="105" fill="#f0fdf4"/>
+      <text id="cytosol-caption" x="22" y="154" font-size="11">Cytoplasm</text>
+    </g>
+    <g id="nuclear-band" data-compartment="nucleus">
+      <rect id="nuclear-box" x="10" y="254" width="560" height="105" fill="#eff6ff"/>
+      <text id="nuclear-caption" x="22" y="276" font-size="11">Nucleus</text>
+    </g>
+  </g>
+  <g id="connectors" data-pathway-layer="edges" transform="translate(15 10)">
+    <g id="drive-svg" data-edge-id="drive" data-source="sensor" data-target="relay" data-relation="activation"
+       data-source-file="external_notes.txt" data-quote="Sensor-A activates Relay-B." data-label-id="drive-caption">
+      <path id="drive-stroke" d="M182 129 C182 162 195 175 195 203" stroke="#15803d" stroke-width="2.6"
+            fill="none" marker-end="url(#bio-activate)"/>
+      <text id="drive-caption" x="215" y="170" font-size="10.5">activates</text>
+    </g>
+    <g id="offset-svg" data-edge-id="offset" data-source="relay" data-target="spare" data-relation="activation"
+       data-source-file="external_notes.txt" data-quote="Relay-B activates Spare-C.">
+      <line id="offset-stroke" x1="257" y1="230" x2="343" y2="230"
+            stroke="#15803d" stroke-width="2.6" marker-end="url(#bio-activate)"/>
+    </g>
+  </g>
+  <g id="glyphs" data-pathway-layer="entities" transform="translate(10 15)">
+    <g id="sensor-svg" data-entity-id="sensor" data-kind="receptor" data-compartment="plasma_membrane"
+       data-source-file="external_notes.txt" data-quote="Plasma membrane receptor Sensor-A.">
+      <rect id="sensor-box" x="125" y="70" width="124" height="54" rx="6" fill="#fef3c7" stroke="#b45309"/>
+      <text id="sensor-name" x="187" y="102" text-anchor="middle" font-size="12">Sensor-A</text>
+    </g>
+    <g id="relay-svg" data-entity-id="relay" data-kind="protein" data-compartment="cytoplasm"
+       data-source-file="external_notes.txt" data-quote="Cytoplasmic protein Relay-B (fold change = 1.2)."
+       data-fold-change="1.2" data-fold-change-id="relay-quantity">
+      <rect id="relay-box" x="138" y="198" width="124" height="54" rx="10" fill="#fef9c3" stroke="#15803d"/>
+      <text id="relay-name" x="200" y="230" text-anchor="middle" font-size="12">Relay-B</text>
+      <text id="relay-quantity" x="200" y="265" text-anchor="middle" font-size="9.5">FC=1.2</text>
+    </g>
+    <g id="spare-svg" data-entity-id="spare" data-kind="protein" data-compartment="cytoplasm"
+       data-source-file="external_notes.txt" data-quote="Cytoplasmic protein Spare-C.">
+      <rect id="spare-box" x="348" y="198" width="124" height="54" rx="10" fill="#dcfce7" stroke="#15803d"/>
+      <text id="spare-name" x="410" y="230" text-anchor="middle" font-size="12">Spare-C</text>
+    </g>
+    <g id="anchor-svg" data-entity-id="anchor" data-kind="gene" data-compartment="nucleus"
+       data-source-file="external_notes.txt" data-quote="Nuclear gene Anchor-D.">
+      <rect id="anchor-box" x="360" y="320" width="124" height="54" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+      <text id="anchor-name" x="422" y="351" text-anchor="middle" font-size="12" font-style="italic">Anchor-D</text>
+    </g>
+  </g>
+  <g id="external-key" data-pathway-layer="legend">
+    <rect id="legend-box" x="610" y="65" width="210" height="160" rx="6" fill="#f8fafc"/>
+    <text id="ext-legend-title" x="623" y="88" font-size="12">Pathway key</text>
+    <line id="legend-rel-activation" x1="620" y1="104" x2="645" y2="104" stroke="#15803d" stroke-width="2"
+          marker-end="url(#bio-activate)"/>
+    <text id="legend-rel-lbl-activation" x="655" y="108" font-size="11">Activation</text>
+    <rect id="legend-fc-up" x="622" y="121" width="18" height="12" fill="#fecaca"/>
+    <text id="legend-fc-lbl-up" x="655" y="131" font-size="11">Up (FC≥1.5)</text>
+    <rect id="legend-fc-down" x="622" y="144" width="18" height="12" fill="#bfdbfe"/>
+    <text id="legend-fc-lbl-down" x="655" y="154" font-size="11">Down (FC≤0.67)</text>
+    <rect id="legend-fc-mid" x="622" y="167" width="18" height="12" fill="#fef9c3"/>
+    <text id="legend-fc-lbl-mid" x="655" y="177" font-size="11">Intermediate FC</text>
+  </g>
+</svg>

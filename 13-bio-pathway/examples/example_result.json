@@ -1,0 +1,23 @@
+{
+  "case_id": "synthetic-pathway-001",
+  "output_contract": {
+    "required_fields": ["case_id", "output_contract", "editable_sources", "exports", "entity_manifest", "edge_manifest", "run_status"],
+    "required_files": ["pathway.svg"]
+  },
+  "editable_sources": ["pathway.svg"],
+  "exports": {"svg": "pathway.svg"},
+  "entity_manifest": [
+    {"id": "cytokine_x", "label": "Cytokine-X", "kind": "ligand", "compartment": "extracellular", "fold_change": 2.4, "source_file": "pathway_notes.md", "quote": "Extracellular ligand Cytokine-X (fold_change = 2.4)"}
+  ],
+  "edge_manifest": [
+    {"id": "p3", "source": "inhibitor_z", "target": "kinase_k1", "relation": "inhibition", "label": "inhibits", "source_file": "pathway_notes.md", "quote": "Inhibitor-Z (fold_change = 0.45) directly inhibits Kinase-K1 activity"}
+  ],
+  "uncertainties": [
+    {"id": "p6", "code": "unspecified_relation", "reason": "Uncertain interaction direction/mechanism marked with dashed ?."}
+  ],
+  "run_status": {
+    "status": "partial",
+    "reasons": ["PNG rendering unavailable", "PDF rendering unavailable", "Uncertainties recorded: 1."],
+    "handover": "Check uncertainties or render_report."
+  }
+}
