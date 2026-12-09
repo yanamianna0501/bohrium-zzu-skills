@@ -1,0 +1,137 @@
+{
+  "audience": "grant_review",
+  "duration_min": 8,
+  "max_slides": 4,
+  "main_slides": [
+    {
+      "claim": "Physics-Guided Graph Nowcasting for Urban Flood Warning",
+      "bullets": [
+        "Pilot feasibility and next research milestones"
+      ],
+      "time_min": 1.0,
+      "evidence_strength": "unverified",
+      "speaker_notes": "State the grant objective immediately: validate 30-minute flood warning accuracy and milestone readiness."
+    },
+    {
+      "claim": "Rain-Gauge Graph Passing Cuts 30-Min Surge RMSE by 21%",
+      "bullets": [
+        "Tested across 4 urban drainage basins (2023-2024 monsoon)",
+        "Physics-guided graph passing lowers 30-min peak RMSE by 21 %"
+      ],
+      "time_min": 2.5,
+      "evidence_strength": "strong_empirical",
+      "conditions": "4 urban drainage basins during 2023-2024 monsoon",
+      "source_anchors": [
+        {
+          "quote": "Pilot deployment across 4 urban drainage basins (2023-2024 monsoon seasons) reduced 30-minute peak surge RMSE by 21 % compared with persistence baselines.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 1"
+        }
+      ],
+      "speaker_notes": "Emphasize that the 21% RMSE reduction is measured against persistence across 4 monitored basins."
+    },
+    {
+      "claim": "Real-Time Telemetry Pipeline Supports Operational Nowcasting",
+      "bullets": [
+        "Uses real-time rain-gauge telemetry",
+        "Passes messages on a physics-guided graph"
+      ],
+      "time_min": 2.5,
+      "evidence_strength": "moderate_conditional",
+      "conditions": "requires operational rain-gauge telemetry",
+      "source_anchors": [
+        {
+          "quote": "relies on physics-guided graph message passing using real-time rain-gauge telemetry.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 2"
+        }
+      ],
+      "speaker_notes": "Explain that real-time gauge access is a requirement for this pilot design."
+    },
+    {
+      "claim": "Arid-Basin Generalization Remains Preliminary Pending Further Testing",
+      "bullets": [
+        "Current pilot covers monsoon urban basins only",
+        "Cross-climate arid basin evaluation planned next"
+      ],
+      "time_min": 2.0,
+      "evidence_strength": "preliminary",
+      "conditions": "arid basins untested",
+      "source_anchors": [
+        {
+          "quote": "Multi-year generalization across arid basins remains preliminary and untested.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 3"
+        },
+        {
+          "quote": "Pilot deployment across 4 urban drainage basins (2023-2024 monsoon seasons)",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 1"
+        }
+      ],
+      "speaker_notes": "Frame the arid-basin gap candidly as the exact scientific deliverable of the requested grant."
+    }
+  ],
+  "backup_slides": [
+    {
+      "claim": "Sensor Calibration Logs & Telemetry Quality Control",
+      "bullets": [
+        "Detailed sensor calibration logs archived in Appendix S2"
+      ],
+      "time_min": 0.0,
+      "evidence_strength": "moderate_conditional",
+      "source_anchors": [
+        {
+          "quote": "Detailed sensor calibration logs are documented in Appendix S2.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 4"
+        }
+      ],
+      "speaker_notes": "Switch here only if panelists ask about rain-gauge drift or maintenance logs."
+    }
+  ],
+  "deferred_items": [
+    {
+      "item": "Raw sensor calibration tables",
+      "reason": "Too granular for the pitch; details are indexed by the calibration backup slide."
+    }
+  ],
+  "qa_preparation": [
+    {
+      "question": "Does the 21% improvement generalize to arid flash-flood basins?",
+      "scrutiny_axis": "external_validity",
+      "answer_points": [
+        "Not yet verified; current data covers 4 monsoon urban basins only."
+      ],
+      "supporting_slide": 4,
+      "source_anchors": [
+        {
+          "quote": "Multi-year generalization across arid basins remains preliminary and untested.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 3"
+        },
+        {
+          "quote": "Pilot deployment across 4 urban drainage basins (2023-2024 monsoon seasons)",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 1"
+        }
+      ]
+    },
+    {
+      "question": "How are sensor drift and calibration handled?",
+      "scrutiny_axis": "data_quality",
+      "answer_points": [
+        "Tracked via Appendix S2 sensor calibration logs."
+      ],
+      "supporting_slide": 5,
+      "source_anchors": [
+        {
+          "quote": "Detailed sensor calibration logs are documented in Appendix S2.",
+          "source_file": "research_brief.md",
+          "locator": "Brief, paragraph 4"
+        }
+      ]
+    }
+  ],
+  "report_goal": "Demonstrate pilot feasibility and justify multi-basin grant extension"
+}

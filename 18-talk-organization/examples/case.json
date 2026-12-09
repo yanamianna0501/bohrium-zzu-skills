@@ -1,0 +1,30 @@
+{
+  "case_id": "synthetic-talk-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "talk_constraints",
+      "slides_manifest",
+      "qa_preparation",
+      "run_status",
+      "talk_constraints.report_goal",
+      "slides_manifest[].role",
+      "qa_preparation[].qa_slide",
+      "change_record",
+      "template_record",
+      "uncertainties"
+    ],
+    "required_files": [
+      "talk_deck.pptx"
+    ]
+  },
+  "constraints": {
+    "report_goal": "Demonstrate pilot feasibility and justify multi-basin grant extension",
+    "audience": "grant_review",
+    "duration_min": 8,
+    "max_slides": 4
+  }
+}

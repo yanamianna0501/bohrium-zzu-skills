@@ -1,0 +1,18 @@
+{
+  "_example": "Illustrative excerpt for the synthetic fixture",
+  "case_id": "synthetic-talk-001",
+  "talk_constraints": {
+    "report_goal": "Demonstrate pilot feasibility and justify multi-basin grant extension",
+    "audience": "grant_review",
+    "duration_min": 8,
+    "max_slides": 4,
+    "main_slide_count": 4,
+    "backup_slide_count": 4,
+    "total_allocated_min": 8
+  },
+  "exports": {"pptx": "talk_deck.pptx", "pdf": "talk_deck.pdf"},
+  "qa_preparation": [
+    {"question": "How are sensor drift and calibration handled?", "supporting_slide": 6, "qa_slide": 8}
+  ],
+  "run_status": {"status": "success", "reasons": []}
+}
