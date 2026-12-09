@@ -1,0 +1,90 @@
+{
+  "case_id": "synthetic-paper-ppt-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "slides_manifest",
+      "run_status"
+    ],
+    "required_files": [
+      "presentation.pptx"
+    ],
+    "schema": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "slides_manifest",
+        "run_status"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "string"
+        },
+        "slides_manifest": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "required": [
+              "slide_index",
+              "claim",
+              "duration_seconds",
+              "source_anchors"
+            ],
+            "properties": {
+              "slide_index": {
+                "type": "integer"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "duration_seconds": {
+                "type": "number"
+              },
+              "source_anchors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_file",
+                    "quote"
+                  ],
+                  "properties": {
+                    "source_file": {
+                      "type": "string"
+                    },
+                    "quote": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "run_status": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "constraints": {
+    "slide_count": 5,
+    "duration_min": 6,
+    "audience": "Research group seminar"
+  }
+}

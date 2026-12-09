@@ -1,0 +1,184 @@
+{
+  "example": "合成示例。以下为使用 paper.md 生成的部分完成结果。PPTX 可通过示例构建命令生成，仅随本示例展示相对路径。",
+  "case_id": "synthetic-paper-ppt-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "slides_manifest",
+      "run_status"
+    ],
+    "required_files": [
+      "presentation.pptx"
+    ],
+    "schema": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "slides_manifest",
+        "run_status"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "string"
+        },
+        "slides_manifest": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "object",
+            "required": [
+              "slide_index",
+              "claim",
+              "duration_seconds",
+              "source_anchors"
+            ],
+            "properties": {
+              "slide_index": {
+                "type": "integer"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "duration_seconds": {
+                "type": "number"
+              },
+              "source_anchors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source_file",
+                    "quote"
+                  ],
+                  "properties": {
+                    "source_file": {
+                      "type": "string"
+                    },
+                    "quote": {
+                      "type": "string"
+                    },
+                    "page": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "run_status": {
+          "type": "object",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "audience": "Research group seminar",
+  "duration_min": 6,
+  "editable_sources": [
+    "presentation.pptx"
+  ],
+  "exports": {
+    "pptx": "presentation.pptx"
+  },
+  "slides_manifest": [
+    {
+      "slide_index": 1,
+      "narrative_role": "title",
+      "claim": "Low-Latency Edge Graph Compression for Sensor Streams",
+      "duration_seconds": 30,
+      "source_anchors": [
+        {
+          "source_file": "paper.md",
+          "quote": "Low-Latency Edge Graph Compression for Sensor Streams"
+        }
+      ],
+      "speaker_notes": "Open by framing the Bluetooth battery bottleneck on wearable nodes before introducing DeltaSketch."
+    },
+    {
+      "slide_index": 2,
+      "narrative_role": "motivation",
+      "claim": "High-Frequency Graph Transmission Drives 38% Battery Overhead",
+      "duration_seconds": 55,
+      "source_anchors": [
+        {
+          "quote": "Bluetooth links, causing 38 % battery overhead.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Emphasize that raw telemetry transmission dominates edge energy consumption, motivating on-device filtering."
+    },
+    {
+      "slide_index": 3,
+      "narrative_role": "method",
+      "claim": "DeltaSketch Combines Quantized Delta Encoding and Window Pruning",
+      "duration_seconds": 85,
+      "source_anchors": [
+        {
+          "quote": "As illustrated in Fig. 1, DeltaSketch updates only delta-exceeding edges on device.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Walk through Fig. 1 from left to right: quantization threshold triggers edge updates while stable links stay silent."
+    },
+    {
+      "slide_index": 4,
+      "narrative_role": "result",
+      "claim": "DeltaSketch Cuts Energy 44.2% at 97.6% F1 Across 12 Subjects",
+      "duration_seconds": 110,
+      "source_anchors": [
+        {
+          "quote": "reduces transmission energy by 44.2 % while retaining 97.6 % F1 accuracy (Table 1).",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Highlight the energy-accuracy trade-off in Table 1 and be ready to cite dataset count (3) if asked about generalization."
+    },
+    {
+      "slide_index": 5,
+      "narrative_role": "limitation_conclusion",
+      "claim": "Effective Under Stationary Sampling; Sensitive Above 15% Burst Loss",
+      "duration_seconds": 80,
+      "source_anchors": [
+        {
+          "quote": "assumes stationary sampling intervals and degrades under burst packet loss exceeding 15 %.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Conclude candidly with the 15% packet-loss boundary and outline adaptive re-sync as next work."
+    }
+  ],
+  "template_requested": "template.pptx",
+  "template_used": null,
+  "run_status": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "template_fallback",
+        "template_file": "template.pptx",
+        "message": "template file is missing or outside the input directory"
+      },
+      {
+        "code": "missing_media",
+        "slide_index": 3,
+        "kind": "image",
+        "requested": "fig1_architecture.png",
+        "message": "requested image is missing or outside the input directory"
+      },
+      {
+        "code": "preview_not_requested",
+        "message": "Use --render to create the required PDF and PNG previews."
+      }
+    ]
+  }
+}

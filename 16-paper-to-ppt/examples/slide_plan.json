@@ -1,0 +1,106 @@
+{
+  "template_file": "template.pptx",
+  "slides": [
+    {
+      "narrative_role": "title",
+      "claim": "Low-Latency Edge Graph Compression for Sensor Streams",
+      "bullets": [
+        "Synthetic Group Seminar Deck (5 Slides)"
+      ],
+      "speaker_notes": "Open by framing the Bluetooth battery bottleneck on wearable nodes before introducing DeltaSketch.",
+      "source_anchors": [
+        {
+          "source_file": "paper.md",
+          "quote": "Low-Latency Edge Graph Compression for Sensor Streams"
+        }
+      ],
+      "duration_seconds": 30
+    },
+    {
+      "narrative_role": "motivation",
+      "claim": "High-Frequency Graph Transmission Drives 38% Battery Overhead",
+      "bullets": [
+        "Wearable sensor networks stream continuous time-series graphs",
+        "Bluetooth link constraints amplify radio energy cost (38 % overhead)"
+      ],
+      "source_anchors": [
+        {
+          "quote": "Bluetooth links, causing 38 % battery overhead.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Emphasize that raw telemetry transmission dominates edge energy consumption, motivating on-device filtering.",
+      "duration_seconds": 55
+    },
+    {
+      "narrative_role": "method",
+      "claim": "DeltaSketch Combines Quantized Delta Encoding and Window Pruning",
+      "bullets": [
+        "Two-stage quantized delta encoder updates changed edges only",
+        "Adaptive window pruning removes redundant transmissions (Fig. 1)"
+      ],
+      "figure_ref": "Fig. 1",
+      "image_file": "fig1_architecture.png",
+      "figure_caption": "Fig. 1: DeltaSketch edge architecture.",
+      "source_anchors": [
+        {
+          "quote": "As illustrated in Fig. 1, DeltaSketch updates only delta-exceeding edges on device.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Walk through Fig. 1 from left to right: quantization threshold triggers edge updates while stable links stay silent.",
+      "duration_seconds": 85
+    },
+    {
+      "narrative_role": "result",
+      "claim": "DeltaSketch Cuts Energy 44.2% at 97.6% F1 Across 12 Subjects",
+      "bullets": [
+        "Evaluated on three wearable datasets (n = 12 subjects)",
+        "44.2 % lower transmission energy with 97.6 % F1 accuracy (Table 1)"
+      ],
+      "figure_ref": "Table 1",
+      "source_anchors": [
+        {
+          "quote": "reduces transmission energy by 44.2 % while retaining 97.6 % F1 accuracy (Table 1).",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Highlight the energy-accuracy trade-off in Table 1 and be ready to cite dataset count (3) if asked about generalization.",
+      "duration_seconds": 110,
+      "table": {
+        "headers": [
+          "Metric",
+          "Reported value"
+        ],
+        "rows": [
+          [
+            "Energy reduction",
+            "44.2 %"
+          ],
+          [
+            "F1",
+            "97.6 %"
+          ]
+        ]
+      }
+    },
+    {
+      "narrative_role": "limitation_conclusion",
+      "claim": "Effective Under Stationary Sampling; Sensitive Above 15% Burst Loss",
+      "bullets": [
+        "Assumes stationary sampling intervals on wearable sensors",
+        "Accuracy degrades when burst packet loss exceeds 15 %"
+      ],
+      "source_anchors": [
+        {
+          "quote": "assumes stationary sampling intervals and degrades under burst packet loss exceeding 15 %.",
+          "source_file": "paper.md"
+        }
+      ],
+      "speaker_notes": "Conclude candidly with the 15% packet-loss boundary and outline adaptive re-sync as next work.",
+      "duration_seconds": 80
+    }
+  ],
+  "audience": "Research group seminar",
+  "duration_min": 6
+}
