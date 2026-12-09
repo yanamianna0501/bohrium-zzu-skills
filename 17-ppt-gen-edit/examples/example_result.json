@@ -1,0 +1,79 @@
+{
+  "case_id": "synthetic-ppt-edit-001",
+  "output_contract": {
+    "required_fields": [
+      "case_id",
+      "output_contract",
+      "editable_sources",
+      "exports",
+      "slides_manifest",
+      "deck_diff",
+      "run_status"
+    ],
+    "required_files": [
+      "deck.pptx"
+    ]
+  },
+  "editable_sources": [
+    "deck.pptx"
+  ],
+  "exports": {
+    "pptx": "deck.pptx"
+  },
+  "slides_manifest": [
+    {
+      "slide_index": 1,
+      "slide_id": 256,
+      "claim": "Solid-State Electrolyte Thermal Stability Update",
+      "speaker_notes": "Introduce the polymer electrolyte thermal challenge and the ceramic composite objective.",
+      "source_anchors": [
+        {
+          "source_file": "materials.md",
+          "quote": "Solid-State Electrolyte Thermal Stability Update",
+          "locator": {
+            "section": "Title"
+          }
+        }
+      ]
+    },
+    {
+      "slide_index": 2,
+      "slide_id": 257,
+      "claim": "12 wt% Al2O3 Filler Improves Thermal Onset to 184 °C",
+      "speaker_notes": "Compare the 118 °C baseline against the 184 °C composite onset using DSC conditions.",
+      "source_anchors": [
+        {
+          "quote": "Adding 12 wt% ceramic Al2O3 filler raises onset decomposition to 184 °C",
+          "source_file": "materials.md"
+        }
+      ]
+    },
+    {
+      "slide_index": 3,
+      "slide_id": 258,
+      "claim": "Composite Retains 91.5% Capacity After 200 Cycles at 0.5 C",
+      "speaker_notes": "Emphasize that cycling retention was measured specifically at 0.5 C for 200 cycles.",
+      "source_anchors": [
+        {
+          "quote": "Cycle retention after 200 cycles at 0.5 C is 91.5 %.",
+          "source_file": "materials.md"
+        }
+      ]
+    }
+  ],
+  "deck_diff": {
+    "changed_slides": [
+      2
+    ],
+    "untouched_slides": [
+      1,
+      3
+    ]
+  },
+  "run_status": {
+    "status": "partial",
+    "reasons": [
+      "PDF/PNG render not requested."
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "slides": [
+    {
+      "claim": "Solid-State Electrolyte Thermal Stability Update",
+      "bullets": [
+        "Weekly Lab Progress (Synthetic 3-Slide Deck)"
+      ],
+      "speaker_notes": "Introduce the polymer electrolyte thermal challenge and the ceramic composite objective.",
+      "source_anchors": [
+        {
+          "source_file": "materials.md",
+          "quote": "Solid-State Electrolyte Thermal Stability Update",
+          "locator": {
+            "section": "Title"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "12 wt% Al2O3 Filler Improves Thermal Onset to 184 °C",
+      "bullets": [
+        "Baseline polymer melts at 118 °C (5 °C/min DSC)",
+        "12 wt% Al2O3 filler shifts onset to 184 °C"
+      ],
+      "source_anchors": [
+        {
+          "quote": "Adding 12 wt% ceramic Al2O3 filler raises onset decomposition to 184 °C",
+          "source_file": "materials.md"
+        }
+      ],
+      "speaker_notes": "Compare the 118 °C baseline against the 184 °C composite onset using DSC conditions."
+    },
+    {
+      "claim": "Composite Retains 91.5% Capacity After 200 Cycles at 0.5 C",
+      "bullets": [
+        "Ionic conductivity reaches 1.4 mS/cm at 60 °C",
+        "200-cycle retention at 0.5 C is 91.5 %"
+      ],
+      "source_anchors": [
+        {
+          "quote": "Cycle retention after 200 cycles at 0.5 C is 91.5 %.",
+          "source_file": "materials.md"
+        }
+      ],
+      "speaker_notes": "Emphasize that cycling retention was measured specifically at 0.5 C for 200 cycles."
+    }
+  ]
+}
