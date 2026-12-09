@@ -1,0 +1,20 @@
+{
+  "title": "Faradaic Efficiency Across Catalysts (Synthetic)",
+  "panel_label": "a",
+  "chart_type": "grouped_bar",
+  "data_file": "experiment_data.csv",
+  "x_col": "Catalyst",
+  "y_cols": ["FE_20mA", "FE_50mA"],
+  "err_cols": ["SD_20mA", "SD_50mA"],
+  "error_semantics": "SD",
+  "sample_size": "n = 3 independent electrodes",
+  "x_label": "Catalyst Formulation",
+  "y_label": "Faradaic Efficiency",
+  "y_unit": "%",
+  "series_labels": {
+    "FE_20mA": "20 mA/cm2",
+    "FE_50mA": "50 mA/cm2"
+  },
+  "preset": "nature_single",
+  "output_stem": "figure"
+}
